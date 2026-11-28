@@ -79,9 +79,9 @@
       "url": "https://valtrainer.github.io/",
       "downloadUrl": "https://github.com/idoraz1/ValTrainer/releases/latest",
       "installUrl": "https://valtrainer.github.io/#winget",
-      "softwareVersion": "1.21.0",
+      "softwareVersion": "1.24.0",
       "datePublished": "2026-10-02",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-28",
       "inLanguage": ["en", "fr", "es", "pt-BR", "de"],
       "license": "https://www.gnu.org/licenses/gpl-3.0.html",
       "isAccessibleForFree": true,
@@ -302,7 +302,7 @@
         </div>
         <div class="feature-text">
           <span class="tag tag-agents">New in 1.4</span>
-          <h3>Agent training for all 29 agents</h3>
+          <h3>Agent training for all 30 agents</h3>
           <p>The Agents screen groups every agent by role. Each agent page shows their abilities, which drill trains each
             one, signature drills played with that agent's own utility, drills for their role, and a 10-minute Lock-In with that agent.</p>
           <ul class="ticks">
@@ -359,8 +359,9 @@
         <div class="feature-text">
           <span class="tag tag-recoil">Recoil</span>
           <h3>Spray control you can see</h3>
-          <p>The Vandal and Phantom follow Riot's documented recoil system: a vertical climb that plateaus, side-locked
-            horizontal drift, spread that grows per bullet, and recovery after a tap or a full spray.</p>
+          <p>Every gun's spray pattern, bullet spread and recovery come from VALORANT's game files, as published by
+            <a href="https://valorant.gs">valorant.gs</a>. The Vandal kicks up 7.6° by its 8th bullet, then bounces around 8° while it drifts and wobbles to the side,
+            and takes about 1.9 s to settle after a full spray.</p>
           <ul class="ticks">
             <li>After every spray, a <b>spray chart</b> and coaching such as “pull down more” or “counter the drift right”.</li>
             <li><b>Spray Transfer:</b> kill every agent in one continuous spray.</li>
@@ -369,7 +370,7 @@
             <li>Guide: <a href="valorant-spray-control.html">how to practise VALORANT spray control</a>.</li>
             <li><b>Aiming down sights like VALORANT:</b> the gun stays low, a thin sight outline appears around your crosshair and the zoom eases in.</li>
           </ul>
-          <p class="note">The per-bullet recoil numbers are reconstructed; Riot never published them.</p>
+          <p class="note">Recoil and spread data: <a href="https://valorant.gs">valorant.gs</a>, read from the game files. The Judge's kick was measured from VALORANT Range footage.</p>
         </div>
       </article>
 
@@ -521,34 +522,36 @@
       <div class="tier" role="listitem" style="--tc:#a08a74"><h3>Rookie</h3><p class="ranks">Iron – Bronze</p>
         <dl><div><dt>Bot reaction</dt><dd>480 ms</dd></div><div><dt>Time to kill you</dt><dd>≈4.4 s</dd></div></dl></div>
       <div class="tier" role="listitem" style="--tc:#ced4dc"><h3>Regular</h3><p class="ranks">Silver – Gold</p>
-        <dl><div><dt>Bot reaction</dt><dd>370 ms</dd></div><div><dt>Time to kill you</dt><dd>≈2.4 s</dd></div></dl></div>
+        <dl><div><dt>Bot reaction</dt><dd>370 ms</dd></div><div><dt>Time to kill you</dt><dd>≈2.5 s</dd></div></dl></div>
       <div class="tier" role="listitem" style="--tc:#2ec8ba"><h3>Veteran</h3><p class="ranks">Platinum – Diamond</p>
         <dl><div><dt>Bot reaction</dt><dd>290 ms</dd></div><div><dt>Time to kill you</dt><dd>≈1.4 s</dd></div></dl></div>
       <div class="tier" role="listitem" style="--tc:#46de8c"><h3>Elite</h3><p class="ranks">Ascendant – Immortal</p>
-        <dl><div><dt>Bot reaction</dt><dd>225 ms</dd></div><div><dt>Time to kill you</dt><dd>≈0.84 s</dd></div></dl></div>
+        <dl><div><dt>Bot reaction</dt><dd>225 ms</dd></div><div><dt>Time to kill you</dt><dd>≈0.91 s</dd></div></dl></div>
       <div class="tier" role="listitem" style="--tc:#ffce54"><h3>Pro</h3><p class="ranks">Radiant</p>
-        <dl><div><dt>Bot reaction</dt><dd>180 ms</dd></div><div><dt>Time to kill you</dt><dd>≈0.53 s</dd></div></dl></div>
+        <dl><div><dt>Bot reaction</dt><dd>180 ms</dd></div><div><dt>Time to kill you</dt><dd>≈0.57 s</dd></div></dl></div>
     </div>
 
     <div class="drills">
       <section class="drill-cat cat-aim reveal" aria-labelledby="cat-aim">
-        <header><h3 id="cat-aim">Aim</h3><span class="count">7 drills</span></header>
+        <header><h3 id="cat-aim">Aim</h3><span class="count">8 drills</span></header>
         <ul>
           <li><b>Gridshot</b>3 targets on a 3×3 grid: speed and click timing.</li>
           <li><b>Head Flicks</b>One real-size head. Flick, click, repeat.</li>
           <li><b>Spidershot</b>Centre target, then a random one. Out and back.</li>
           <li><b>Strafe Tracking</b>A target that strafes with realistic stops and reversals.</li>
           <li><b>Microshot</b>Tiny, close heads for small corrections.</li>
+          <li><b>Microshot Dense</b>Two small heads close together: every shot a tiny correction.</li>
           <li><b>Target Switch</b>Three strafing agents. Switch fast, don't overflick.</li>
           <li><b>Pop-up Reflex</b>Heads that vanish in a split second.</li>
         </ul>
       </section>
       <section class="drill-cat cat-valorant reveal" aria-labelledby="cat-val">
-        <header><h3 id="cat-val">VALORANT</h3><span class="count">4 drills</span></header>
+        <header><h3 id="cat-val">VALORANT</h3><span class="count">5 drills</span></header>
         <ul>
           <li><b>Strafe Bots</b>A–D strafing bots with Vandal damage.</li>
           <li><b>Peek Practice</b>Bots wide-swing, and jiggle-peek on higher tiers.</li>
           <li><b>Operator</b>2.5× scope, bolt action, bots crossing a gap at 22–45 m.</li>
+          <li><b>Sheriff One-Taps</b>One click, one head with the Sheriff at 8–45 m.</li>
           <li><b>Long-range Taps</b>30–50 m Vandal taps with a recoil-reset ring.</li>
         </ul>
       </section>
@@ -561,16 +564,19 @@
         </ul>
       </section>
       <section class="drill-cat cat-movement reveal" aria-labelledby="cat-move">
-        <header><h3 id="cat-move">Movement</h3><span class="count">4 drills</span></header>
+        <header><h3 id="cat-move">Movement</h3><span class="count">7 drills</span></header>
         <ul>
           <li><b>Counter-Strafe</b>Strafe, stop, one-tap the bot that appears.</li>
+          <li><b>Strafe Duels</b>A bot that strafes, crouches and stop-shoots like a player.</li>
           <li><b>Peek Duels</b>Swing a corner on a bot holding the angle. It shoots back.</li>
           <li><b>Jump Peek</b>Spot an Operator mid-jump, then punish his miss.</li>
           <li><b>Jiggle Peek</b>Bait the Op with your shoulder, swing during his bolt.</li>
+          <li><b>Mixed Peeks</b>Hold an angle against baits and real peeks.</li>
+          <li><b>Strafe Jump</b>Cross a gap a rifler is holding, at full speed from cover to cover.</li>
         </ul>
       </section>
       <section class="drill-cat cat-map reveal" aria-labelledby="cat-map">
-        <header><h3 id="cat-map">Map</h3><span class="count">5 drills · 6 maps</span></header>
+        <header><h3 id="cat-map">Map</h3><span class="count">5 drills · 11 maps</span></header>
         <ul>
           <li><b>Site Clear</b>Attack through real chokes against defenders holding real angles.</li>
           <li><b>Deathmatch</b>Free-for-all against 3–6 bots at your tier.</li>
@@ -597,7 +603,7 @@
       <section class="drill-cat cat-coach reveal" aria-labelledby="cat-coach">
         <header><h3 id="cat-coach">Coach</h3><span class="count">2 tools</span></header>
         <ul>
-          <li><b>Sens Finder</b>A blind A/B test of about 13 minutes.</li>
+          <li><b>Sens Finder</b>A blind A/B test of about 16 minutes (or a short test in half that), plus Compare 2 sens.</li>
           <li><b>Crosshair Finder</b>The primary, ADS or sniper crosshair you see and shoot best with, in about 6 minutes.</li>
         </ul>
       </section>
@@ -611,9 +617,9 @@
     </div>
 
     <div class="panel reveal" style="margin-top:1rem">
-      <h3>All 29 agents</h3>
+      <h3>All 30 agents</h3>
       <div class="roster">
-        <div><h4>DUELISTS</h4><ul><li>Iso</li><li>Jett</li><li>Neon</li><li>Phoenix</li><li>Raze</li><li>Reyna</li><li>Waylay</li><li>Yoru</li></ul></div>
+        <div><h4>DUELISTS</h4><ul><li>Hush</li><li>Iso</li><li>Jett</li><li>Neon</li><li>Phoenix</li><li>Raze</li><li>Reyna</li><li>Waylay</li><li>Yoru</li></ul></div>
         <div><h4>INITIATORS</h4><ul><li>Breach</li><li>Fade</li><li>Gekko</li><li>KAY/O</li><li>Skye</li><li>Sova</li><li>Tejo</li></ul></div>
         <div><h4>CONTROLLERS</h4><ul><li>Astra</li><li>Brimstone</li><li>Clove</li><li>Harbor</li><li>Miks</li><li>Omen</li><li>Viper</li></ul></div>
         <div><h4>SENTINELS</h4><ul><li>Chamber</li><li>Cypher</li><li>Deadlock</li><li>Killjoy</li><li>Sage</li><li>Veto</li><li>Vyse</li></ul></div>
@@ -886,7 +892,40 @@
     </header>
     <ol class="timeline">
       <li class="release latest reveal">
-        <div class="ver">1.21.0<small>17 Nov 2026</small><span class="badge">Latest</span></div>
+        <div class="ver">1.24.0<small>27 Nov 2026</small><span class="badge">Latest</span></div>
+        <div>
+          <h3>Recoil from the game files and fairer bots</h3>
+          <ul>
+            <li>Every gun's spray pattern, spread and recovery now come from VALORANT's game files, via <a href="https://valorant.gs">valorant.gs</a>: sprays climb harder and sooner</li>
+            <li>Aiming down sights cuts Vandal, Phantom, Warden and Odin recoil by 30%, and shooting while walking is as inaccurate as in VALORANT</li>
+            <li>Counter-strafing stops you in about 0.10 s, measured from real VALORANT footage</li>
+            <li>Bots only react once you could see them, and never faster than a human (150 ms at Pro)</li>
+          </ul>
+        </div>
+      </li>
+      <li class="release reveal">
+        <div class="ver">1.23.0<small>24 Nov 2026</small></div>
+        <div>
+          <h3>Strafe Jump, room themes and your mouse setup</h3>
+          <ul>
+            <li>Strafe Jump: cross a gap an enemy rifler is holding, graded on how long he saw you, your speed and your landing</li>
+            <li>Room themes for the training rooms: DARK and DEFAULT free, six more unlock as you level up</li>
+            <li>Mouse DPI and polling rate in the ESC menu, and compare your sens history by DPI, polling rate or full setup</li>
+          </ul>
+        </div>
+      </li>
+      <li class="release reveal">
+        <div class="ver">1.22.0<small>22 Nov 2026</small></div>
+        <div>
+          <h3>Which sens do you really aim best with?</h3>
+          <ul>
+            <li>Your sens history in the coach: which sensitivity you actually score best with, compared fairly</li>
+            <li>Sens Finder: Compare 2 sens, 8 short blind rounds between two sensitivities you like</li>
+          </ul>
+        </div>
+      </li>
+      <li class="release reveal">
+        <div class="ver">1.21.0<small>17 Nov 2026</small></div>
         <div>
           <h3>Five new maps, real footsteps and a better jump peek</h3>
           <ul>
