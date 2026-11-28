@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ValTrainer stream overlay</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<!--
+  Hosted at https://valtrainer.github.io/overlay/
+  ValTrainer stream overlay (OBS / Streamlabs browser source, transparent background).
+  URL options:
+    ?every=300   seconds between appearances (default 300; 0 = play once)
+    ?first=5     seconds before the first appearance (default 5)
+    ?pos=bl      corner: tl, tr, bl, br (default bl)
+    ?scale=1     size multiplier (default 1)
+    ?code=...    optional second line, e.g. "!valtrainer in chat"
+  Render mode (used to make the WebM): ?t=2.5 freezes the animation at 2.5 s.
+-->
+<style>
+  :root{--bg:#0f1923;--panel:#182430;--red:#ff4655;--teal:#2ee6e6;--text:#ece8e1;--dim:#a3ada6;
+        --f-display:"Bahnschrift SemiBold Condensed","Bahnschrift Condensed","DIN Condensed","Roboto Condensed",sans-serif;
+        --f-ui:"Bahnschrift","Segoe UI",system-ui,sans-serif;--D:9s}
+  html,body{margin:0;background:transparent;overflow:hidden;width:100vw;height:100vh}
+  .wrap{position:absolute;left:48px;bottom:56px;transform-origin:left bottom}
+  .wrap.tr,.wrap.br{left:auto;right:48px;transform-origin:right bottom}
+  .wrap.tl,.wrap.tr{bottom:auto;top:48px}
+  .card{position:relative;display:flex;align-items:center;gap:22px;padding:18px 34px 18px 18px;
+        background:linear-gradient(90deg,rgba(15,25,35,.96),rgba(24,36,48,.94));
+        clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%);
+        box-shadow:0 10px 40px rgba(0,0,0,.45);opacity:0}
+  .bar{position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--red)}
+  .sweep{position:absolute;inset:0;background:var(--red);transform-origin:left;transform:scaleX(0)}
+  .logo{width:84px;height:84px;flex:none;position:relative}
+  .logo svg{width:100%;height:100%;display:block}
+  .dot{transform-origin:62.5px 39.5px}
+  .txt{display:flex;flex-direction:column;gap:4px;min-width:0}
+  .name{font-family:var(--f-display);font-size:46px;line-height:1;letter-spacing:.04em;color:var(--text);white-space:nowrap}
+  .name b{color:var(--red);font-weight:inherit}
+  .tag{font-family:var(--f-ui);font-size:20px;color:var(--dim);white-space:nowrap}
+  .url{font-family:var(--f-ui);font-weight:600;font-size:21px;color:var(--teal);white-space:nowrap;letter-spacing:.02em}
+  .line{opacity:0}
+  .free{position:absolute;top:-16px;right:40px;z-index:2;background:var(--red);color:#fff;font-family:var(--f-display);
+        font-size:20px;letter-spacing:.08em;padding:4px 12px;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);opacity:0}
+
+  .play .card{animation:card var(--D) cubic-bezier(.2,.8,.2,1) both}
+  .play .sweep{animation:sweep var(--D) both}
+  .play .l1{animation:l1 var(--D) both}
+  .play .l2{animation:l2 var(--D) both}
+  .play .l3{animation:l3 var(--D) both}
+  .play .free{animation:free var(--D) both}
+  .play .dot{animation:dot var(--D) both}
+  .play .vpath{animation:v var(--D) both}
+
+  @keyframes card{0%{opacity:0;transform:translateX(-60px)}5%{opacity:1;transform:none}90%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateX(-60px)}}
+  @keyframes sweep{0%{transform:scaleX(0);transform-origin:left}5%{transform:scaleX(1);transform-origin:left}5.01%{transform-origin:right}11%,100%{transform:scaleX(0);transform-origin:right}}
+  @keyframes v{0%,8%{stroke-dashoffset:300;fill-opacity:0}16%{stroke-dashoffset:0;fill-opacity:0}20%,100%{stroke-dashoffset:0;fill-opacity:1}}
+  @keyframes dot{0%,19%{transform:scale(0)}23%{transform:scale(1.6)}26%{transform:scale(1)}50%{transform:scale(1)}53%{transform:scale(1.5)}56%,100%{transform:scale(1)}}
+  @keyframes l1{0%,11%{opacity:0;transform:translateY(10px)}16%,100%{opacity:1;transform:none}}
+  @keyframes l2{0%,15%{opacity:0;transform:translateY(10px)}20%,100%{opacity:1;transform:none}}
+  @keyframes l3{0%,19%{opacity:0;transform:translateY(10px)}24%,100%{opacity:1;transform:none}}
+  @keyframes free{0%,25%{opacity:0;transform:scale(.6) rotate(-6deg)}28%{opacity:1;transform:scale(1.12) rotate(-3deg)}31%,88%{opacity:1;transform:rotate(-3deg)}92%,100%{opacity:0}}
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap">
+  <div class="card">
+    <div class="bar"></div>
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 100 100">
+        <rect x="2" y="2" width="96" height="96" rx="9" fill="#111a24"/>
+        <path class="vpath" d="M20 23 H36 L50 63 L64 23 H80 L57 79 H43 Z" fill="#ff4655" stroke="#ff4655" stroke-width="2.5"
+              stroke-dasharray="300" stroke-linejoin="round"/>
+        <rect class="dot" x="58" y="35" width="9" height="9" fill="#2ee6e6"/>
+      </svg>
+    </div>
+    <div class="txt">
+      <div class="name line l1">VAL<b>TRAINER</b></div>
+      <div class="tag line l2" id="tag">Free aim trainer for VALORANT players</div>
+      <div class="url line l3">valtrainer.github.io</div>
+    </div>
+    <div class="sweep"></div>
+  </div>
+  <div class="free">FREE &amp; OPEN SOURCE</div>
+</div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), w=document.getElementById('wrap');
+  var pos=(q.get('pos')||'bl').toLowerCase(); if(/^(tl|tr|bl|br)$/.test(pos)) w.classList.add(pos);
+  var s=parseFloat(q.get('scale')); if(s>0) w.style.transform='scale('+s+')';
+  if(q.get('code')) document.getElementById('tag').textContent=q.get('code');
+  var D=9, t=q.get('t');
+  if(t!==null){ // render mode: freeze at time t
+    document.querySelectorAll('.card,.sweep,.line,.free,.dot,.vpath').forEach(function(e){
+      e.style.animationDelay=(-parseFloat(t))+'s'; e.style.animationPlayState='paused';});
+    w.classList.add('play'); return;
+  }
+  var every=q.has('every')?parseFloat(q.get('every')):300, first=q.has('first')?parseFloat(q.get('first')):5;
+  function play(){ w.classList.remove('play'); void w.offsetWidth; w.classList.add('play'); }
+  setTimeout(function(){ play(); if(every>0) setInterval(play,(every)*1000); }, first*1000);
+})();
+</script>
+</body>
+</html>
