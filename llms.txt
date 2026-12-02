@@ -2,7 +2,7 @@
 
 > ValTrainer is a free, open-source (GPL-3.0-or-later) aim, movement and utility trainer for VALORANT players, for Windows 10 and 11. It imports your VALORANT sensitivity, crosshair and keybinds (read-only), so drills feel like the game. Fan-made; not affiliated with or endorsed by Riot Games.
 
-- Website: https://valtrainer.github.io/
+- Website: https://valtrainer.dev/
 - Download: https://github.com/idoraz1/ValTrainer/releases/latest (installer or portable .zip)
 - Install with winget: `winget install Valtrainer.ValTrainer`
 - itch.io: https://idoraz1.itch.io/valtrainer
@@ -29,8 +29,8 @@ ValTrainer is narrower than general aim trainers such as Aim Lab or KovaaK's: it
 
 ## Guides
 
-- [Find your VALORANT sensitivity with a blind A/B test](https://valtrainer.github.io/valorant-sensitivity-finder.html)
-- [A free Aim Lab and KovaaK's alternative built for VALORANT](https://valtrainer.github.io/aim-lab-alternative.html)
-- [VALORANT crosshair codes: pick, import and test a crosshair](https://valtrainer.github.io/valorant-crosshair.html)
-- [VALORANT spray control: Vandal and Phantom recoil practice](https://valtrainer.github.io/valorant-spray-control.html)
-- [A VALORANT warm up routine before ranked](https://valtrainer.github.io/valorant-warm-up.html)
+- [Find your VALORANT sensitivity with a blind A/B test](https://valtrainer.dev/valorant-sensitivity-finder.html)
+- [A free Aim Lab and KovaaK's alternative built for VALORANT](https://valtrainer.dev/aim-lab-alternative.html)
+- [VALORANT crosshair codes: pick, import and test a crosshair](https://valtrainer.dev/valorant-crosshair.html)
+- [VALORANT spray control: Vandal and Phantom recoil practice](https://valtrainer.dev/valorant-spray-control.html)
+- [A VALORANT warm up routine before ranked](https://valtrainer.dev/valorant-warm-up.html)

@@ -1,7 +1,7 @@
-# valtrainer.github.io
+# valtrainer.github.io (valtrainer.dev)
 
 The website of **ValTrainer**, a free aim, movement and utility trainer that plays with your own VALORANT settings:
-**<https://valtrainer.github.io/>**
+**<https://valtrainer.dev/>**
 
 - The app, its source code, releases and issues: <https://github.com/idoraz1/ValTrainer>
 - This repository is the static site (plain HTML, CSS and JavaScript, no build step). Every push to `main` is published
