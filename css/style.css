@@ -518,3 +518,14 @@ td.num { font-variant-numeric: tabular-nums; }
 .lp-table thead th { color: var(--text); }
 .lp-table tbody th { color: var(--dim); font-weight: 600; }
 .lp-cta .btn { margin: 0.25rem 0.5rem 0.25rem 0; }
+
+/* Gear box (affiliate picks on guide pages) */
+.gear-list { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin: 1rem 0; }
+.gear-item { display: grid; gap: 0.3rem; padding: 1rem 1.1rem; background: var(--panel-2); border: 1px solid var(--line); color: var(--text); text-decoration: none; transition: border-color 0.15s; }
+.gear-item:hover { border-color: var(--red); color: var(--text); }
+.gear-item:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+.gear-kind { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); font-weight: 600; }
+.gear-item strong { font-size: 1.1rem; }
+.gear-why { color: var(--dim); font-size: 0.95rem; }
+.gear-go { font-weight: 600; font-size: 0.9rem; margin-top: 0.25rem; }
+@media (prefers-reduced-motion: reduce) { .gear-item { transition: none; } }
