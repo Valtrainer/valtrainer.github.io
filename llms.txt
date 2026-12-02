@@ -21,7 +21,7 @@
 - Rewind: replay any run in 3D.
 - Original gun skins earned through progression (cosmetic only).
 - Languages: English, French, Spanish, Portuguese (Brazil), German.
-- Free: no ads, no account, no paid tier. Updates itself (opt-in).
+- Free: no ads in the app, no account, no paid tier. Updates itself (opt-in).
 
 ## Comparison
 
