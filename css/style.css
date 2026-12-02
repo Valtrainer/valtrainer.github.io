@@ -529,3 +529,37 @@ td.num { font-variant-numeric: tabular-nums; }
 .gear-why { color: var(--dim); font-size: 0.95rem; }
 .gear-go { font-weight: 600; font-size: 0.9rem; margin-top: 0.25rem; }
 @media (prefers-reduced-motion: reduce) { .gear-item { transition: none; } }
+
+/* Guides dropdown in the header nav */
+.nav-guides { position: relative; }
+.nav-guides summary {
+  list-style: none; cursor: pointer; padding: 0.5rem 0.75rem; color: var(--dim); white-space: nowrap;
+  font: 600 0.82rem/1 var(--f-ui); letter-spacing: 0.16em; text-transform: uppercase;
+}
+.nav-guides summary::-webkit-details-marker { display: none; }
+.nav-guides summary::after { content: ""; display: inline-block; margin-left: 0.4rem; border: 0.28rem solid transparent; border-top-color: currentColor; border-bottom: 0; vertical-align: 0.15em; }
+.nav-guides summary:hover, .nav-guides details[open] summary { color: var(--text); }
+.site-nav .nav-menu {
+  position: absolute; top: calc(100% + 0.5rem); left: 0; z-index: 60; display: grid; gap: 0; min-width: 15rem;
+  padding: 0.4rem; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+.site-nav .nav-menu a { padding: 0.65rem 0.75rem; letter-spacing: 0.02em; text-transform: none; font-size: 0.95rem; color: var(--text); }
+.site-nav .nav-menu a:hover, .site-nav .nav-menu a[aria-current="page"] { background: var(--panel-2); }
+.site-nav .nav-menu a[aria-current="page"] { box-shadow: inset 2px 0 0 var(--red); }
+.site-nav .nav-menu-all { border-top: 1px solid var(--line); margin-top: 0.3rem; padding-top: 0.3rem; }
+.site-nav .nav-menu-all a { color: var(--dim); }
+@media (max-width: 1100px) { .site-nav .nav-wide { display: none; } }
+@media (max-width: 900px) {
+  .site-nav { display: block; margin-left: auto; }
+  .site-nav > ul > li:not(.nav-guides) { display: none; }
+  .site-nav .nav-menu { left: auto; right: 0; }
+  .gh-link { margin-left: 0; }
+}
+@media (max-width: 600px) { .site-header .wrap { gap: 0.5rem; } .gh-link { display: none; } .nav-guides summary { padding: 0.5rem 0.5rem; letter-spacing: 0.1em; } .brand span { font-size: 1.35rem; } }
+@media (max-width: 420px) { .brand span { display: none; } }
+/* Home: guides + gear */
+.guide-list .gear-item { align-content: start; }
+@media (min-width: 1000px) { .gear-list.guide-list { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.gear-home { margin-top: 3rem; display: grid; gap: 0.5rem; }
+.gear-home h3 { font: 700 1.8rem/1.1 var(--f-display); text-transform: uppercase; letter-spacing: 0.02em; }
+.gear-home .gear-list { grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
