@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ValTrainer Crew: build ValTrainer with us · ValTrainer</title>
+<meta name="description" content="Join the ValTrainer Crew: make clips, art, translations and fixes for the free VALORANT aim trainer, earn points for approved work, and share in what it earns.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://valtrainer.dev/crew.html">
+<meta name="theme-color" content="#0f1923">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/crew.css">
+<script>document.documentElement.className += " js";</script>
+<script src="js/main.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js" defer></script>
+<script src="js/crew.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="ValTrainer home">
+      <img src="favicon-32.png" alt="" width="32" height="32">
+      <span><b>VAL</b>TRAINER</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/#features">Features</a></li>
+        <li><a href="/#drills">Drills</a></li>
+        <li class="nav-guides">
+          <details>
+            <summary>Guides</summary>
+            <ul class="nav-menu">
+              <li><a href="/valorant-sensitivity-finder.html">Sens Finder</a></li>
+              <li><a href="/valorant-crosshair.html">Crosshair codes</a></li>
+              <li><a href="/valorant-spray-control.html">Spray control</a></li>
+              <li><a href="/valorant-warm-up.html">Warm-up</a></li>
+              <li><a href="/aim-lab-alternative.html">Aim Lab alternative</a></li>
+              <li class="nav-menu-all"><a href="/#guides">All guides and gear</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="/#gear">Gear</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/crew.html" aria-current="page">Crew</a></li>
+        <li><a href="https://discord.gg/Y6UKUX89C8">Discord</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary btn-sm" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download</a>
+  </div>
+</header>
+
+<main id="main" class="crew">
+
+<div class="crew-bar">
+  <div class="wrap crew-bar-in">
+    <nav class="crew-tabs" aria-label="Crew">
+      <a href="#join" data-tab="join">Crew</a>
+      <a href="#apply" data-tab="apply">Apply</a>
+      <a href="#path" data-tab="path">My path</a>
+      <a href="#quests" data-tab="quests">Quests</a>
+      <a href="#studio" data-tab="studio" data-need="member">Studio</a>
+      <a href="#review" data-tab="review" data-need="reviewer">Review</a>
+      <a href="#ledger" data-tab="ledger">Ledger</a>
+    </nav>
+    <div class="crew-me">
+      <span class="banner-demo">BETA</span>
+      <span id="me" class="crew-chip">Not logged in</span>
+      <button type="button" class="btn btn-primary btn-sm" id="login">Log in with Discord</button>
+      <button type="button" class="btn btn-ghost btn-sm" id="logout" hidden>Log out</button>
+    </div>
+  </div>
+</div>
+
+<div class="crew-phase">
+  <div class="wrap"><p><b>Points phase.</b> Crew work earns points now. Cash payouts start once ValTrainer's money path is approved by Riot Games, and every point you earn carries over.</p></div>
+</div>
+
+<div class="wrap"><p id="status" class="crew-status" role="status" aria-live="polite" hidden></p></div>
+
+<!-- CREW (landing) -->
+<section class="section crew-view" data-view="join" aria-labelledby="join-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">ValTrainer Crew</p>
+      <h1 id="join-title">Build ValTrainer with us</h1>
+      <p>ValTrainer is a free aim trainer for VALORANT players, in 5 languages, with a new release almost every week. It needs reach. Join a team, do what you're good at, and own a fixed, public share of what it earns.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#apply">Apply for a role</a>
+        <a class="btn btn-ghost" href="#ledger">How points and money work</a>
+      </div>
+      <p class="note">Crew login is website-only and optional. The ValTrainer app still needs no account and sends nothing. Your Discord name and avatar are shown on the public ledger.</p>
+    </header>
+
+    <div class="crew-grid3">
+      <div class="panel"><h3>Fixed team splits</h3><p class="dim">Each team owns a set share, decided before anyone joins. Nobody gets more by arguing.</p></div>
+      <div class="panel"><h3>Points inside a team</h3><p class="dim">Approved work earns points. When payouts open, each team's share is split by points.</p></div>
+      <div class="panel"><h3>Nothing posts unchecked</h3><p class="dim">Videos pass auto-checks, a team lead and the owner before the official ValTrainer accounts post them.</p></div>
+    </div>
+
+    <h2 class="crew-h2">The planned split</h2>
+    <div class="crew-split" id="split" aria-hidden="true"></div>
+    <ul class="crew-legend" id="legend"></ul>
+
+    <h2 class="crew-h2">Open roles</h2>
+    <div class="crew-roles" id="roles"></div>
+  </div>
+</section>
+
+<!-- APPLY -->
+<section class="section crew-view" data-view="apply" aria-labelledby="apply-title" hidden>
+  <div class="wrap crew-narrow">
+    <header class="sec-head">
+      <p class="kicker">Apply</p>
+      <h1 id="apply-title">Apply to the crew</h1>
+    </header>
+    <div id="apply-gate"></div>
+    <div id="apply-body" hidden>
+      <ol class="crew-steps" id="steps"></ol>
+      <form id="apply-form" class="crew-form" novalidate>
+        <fieldset data-step="1">
+          <legend>Which role?</legend>
+          <div id="role-pick" class="crew-pick"></div>
+        </fieldset>
+        <fieldset data-step="2" hidden>
+          <legend>Three quick questions</legend>
+          <label for="a-why">Why do you want to build this with us?</label>
+          <textarea id="a-why" rows="3" maxlength="2000" required></textarea>
+          <label for="a-made">What have you made before? Links welcome.</label>
+          <textarea id="a-made" rows="3" maxlength="2000"></textarea>
+          <label for="a-hours">How many hours a week can you give?</label>
+          <input id="a-hours" type="text" maxlength="100">
+        </fieldset>
+        <fieldset data-step="3" hidden>
+          <legend>Show us a sample</legend>
+          <p class="dim" id="sample-hint"></p>
+          <label for="a-link">Link to your sample (https://…)</label>
+          <input id="a-link" type="url" placeholder="https://" maxlength="500" required>
+          <div class="crew-agree"><input id="a-ok" type="checkbox"><label for="a-ok">I understand: a 2-week trial first, fixed team splits, points only for approved work, and payouts only after the money path opens. I will use no Riot art, audio or logos.</label></div>
+        </fieldset>
+        <div class="crew-actions">
+          <button type="button" class="btn btn-ghost" id="a-back">Back</button>
+          <button type="submit" class="btn btn-primary" id="a-next">Next</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- MY PATH -->
+<section class="section crew-view" data-view="path" aria-labelledby="path-title" hidden>
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">My path</p>
+      <h1 id="path-title">Your path</h1>
+      <p id="path-line"></p>
+    </header>
+    <ol class="crew-stages" id="stages"></ol>
+    <div class="crew-grid2" id="path-cards" hidden>
+      <div class="panel">
+        <h3>Trial checklist</h3>
+        <ul class="crew-check" id="checklist"></ul>
+        <a class="btn btn-primary btn-sm" href="#studio">Open the Studio</a>
+      </div>
+      <div class="panel">
+        <h3>Your numbers</h3>
+        <div class="crew-nums" id="nums"></div>
+        <p class="dim small">Points carry over into your share when payouts open.</p>
+      </div>
+    </div>
+    <div id="path-cta"></div>
+  </div>
+</section>
+
+<!-- QUESTS -->
+<section class="section crew-view" data-view="quests" aria-labelledby="quests-title" hidden>
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">Quests</p>
+      <h1 id="quests-title">Quests</h1>
+      <p>Each quest says exactly what "done" means. Everything goes through the Studio; nobody posts on their own.</p>
+    </header>
+    <div class="crew-list" id="quests"></div>
+  </div>
+</section>
+
+<!-- STUDIO -->
+<section class="section crew-view" data-view="studio" aria-labelledby="studio-title" hidden>
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">Studio</p>
+      <h1 id="studio-title">Studio</h1>
+      <p>Submit finished work. Videos are checked, reviewed and approved, then the official ValTrainer accounts post them with your name in the caption.</p>
+    </header>
+    <div id="studio-gate"></div>
+    <div class="crew-grid2" id="studio-body" hidden>
+      <form class="panel crew-form" id="studio-form" novalidate>
+        <h3>New submission</h3>
+        <label for="v-quest">Quest</label>
+        <select id="v-quest" class="crew-select"></select>
+        <div id="v-video-fields">
+          <label for="v-file" class="crew-drop" id="v-drop">Choose a vertical video<br><span class="small dim">9:16 · 15–60 s · MP4, MOV or WebM · up to 50 MB</span></label>
+          <input id="v-file" type="file" accept="video/mp4,video/quicktime,video/webm" class="sr-only">
+        </div>
+        <div id="v-link-fields" hidden>
+          <label for="v-proof">Link to your work (https://…)</label>
+          <input id="v-proof" type="url" placeholder="https://" maxlength="500">
+        </div>
+        <label for="v-title">Title</label>
+        <input id="v-title" type="text" maxlength="120" required>
+        <label for="v-cap">Caption</label>
+        <textarea id="v-cap" rows="4" maxlength="2200">Free aim trainer for VALORANT players, link in bio. Fan-made, not endorsed by Riot Games.</textarea>
+        <fieldset class="crew-targets" id="v-targets">
+          <legend>Post to</legend>
+          <label><input type="checkbox" value="youtube" checked> YouTube Shorts</label>
+          <label><input type="checkbox" value="instagram" checked> Instagram Reels</label>
+          <label class="dim"><input type="checkbox" value="tiktok" disabled> TikTok (after TikTok's app review)</label>
+        </fieldset>
+        <button class="btn btn-primary" type="submit" id="v-submit">Run checks and submit</button>
+      </form>
+      <div class="panel">
+        <h3>Auto-checks</h3>
+        <p class="dim small">Run on your video and caption before upload. A person checks the rest.</p>
+        <ul class="crew-check" id="checks"></ul>
+      </div>
+    </div>
+    <h2 class="crew-h2">Your submissions</h2>
+    <div class="crew-list" id="mine"></div>
+  </div>
+</section>
+
+<!-- REVIEW -->
+<section class="section crew-view" data-view="review" aria-labelledby="review-title" hidden>
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">Review</p>
+      <h1 id="review-title">Review</h1>
+      <p>A team lead checks the work; the owner gives the final yes before anything is posted. Every decision goes in the public ledger.</p>
+    </header>
+    <div class="crew-gates" id="gates" role="group" aria-label="Review queue"></div>
+    <div class="crew-list" id="queue"></div>
+  </div>
+</section>
+
+<!-- LEDGER -->
+<section class="section crew-view" data-view="ledger" aria-labelledby="ledger-title" hidden>
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">Ledger</p>
+      <h1 id="ledger-title">The ledger</h1>
+      <p>Public to everyone. Points now; money once the money path opens.</p>
+    </header>
+    <div class="crew-grid2">
+      <div class="panel"><h3>Money path</h3><ul class="crew-check" id="money"></ul></div>
+      <div class="panel"><h3>Team points, all time</h3><div class="table-wrap crew-table"><table class="lp-table"><tbody id="team-pts"></tbody></table></div></div>
+    </div>
+    <div class="panel crew-mt">
+      <h3>Who holds the points</h3>
+      <p class="dim small">When payouts open, each team's share is split by its members' points.</p>
+      <div class="table-wrap crew-table"><table class="lp-table"><thead><tr><th>Member</th><th>Team</th><th>Points</th><th>Share of team</th></tr></thead><tbody id="holders"></tbody></table></div>
+    </div>
+    <div class="panel crew-mt">
+      <h3>Decision log</h3>
+      <ul class="crew-log" id="log"></ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="legal">
+      <p>Copyright © 2026 ValTrainer contributors. ValTrainer is free software under the GNU General Public License, version 3 or (at your option) any later version.</p>
+      <p>ValTrainer uses no Riot art, audio or models. ValTrainer is fan-made and is not endorsed by or affiliated with Riot Games. VALORANT and its agent and map names are trademarks of Riot Games, Inc.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
