@@ -170,7 +170,7 @@
   </div>
 </section>
 
-<section class="block" aria-labelledby="does">
+<section class="block" id="features" aria-labelledby="does">
   <div class="wrap">
     <h2 id="does">What the app does with your aim</h2>
     <div class="catalogue">
@@ -231,7 +231,7 @@
   </div>
 </section>
 
-<section class="block paper" aria-labelledby="tools">
+<section class="block paper" id="guides" aria-labelledby="tools">
   <div class="wrap">
     <h2 id="tools">Four things you can use right now, without installing anything</h2>
     <div class="tools">
@@ -297,7 +297,7 @@
   <div class="wrap split">
     <div>
       <h2 id="install-title">Installing it</h2>
-      <p>The installer needs no admin rights and nothing else on your PC. It works on 64-bit Windows 10 and 11, takes about 450 MB, and picks a graphics preset for your card on the first start. An old Quadro P2000 or GTX 1050 runs Low at about 290 to 360 FPS in 1080p.</p>
+      <p id="requirements">The installer needs no admin rights and nothing else on your PC. It works on 64-bit Windows 10 and 11, takes about 450 MB, and picks a graphics preset for your card on the first start. An old Quadro P2000 or GTX 1050 runs Low at about 290 to 360 FPS in 1080p.</p>
       <p>Windows will probably warn you, because ValTrainer isn't code-signed yet. Click <b>More info</b>, then <b>Run anyway</b>. If you want to be sure the file is ours, compare its hash with <a data-dl="sums" href="https://github.com/idoraz1/ValTrainer/releases/latest">SHA256SUMS.txt</a> from the same release:</p>
       <div class="cmd"><code id="hash-cmd">Get-FileHash .\<span data-filename="setup">ValTrainer-1.29.0-Setup.exe</span> -Algorithm SHA256</code><button type="button" data-copy="hash-cmd">Copy</button></div>
     </div>
@@ -307,7 +307,7 @@
       <p class="note">winget downloads the same installer and checks it for you. Microsoft reviews each version first, so new ones show up there a day or two later.</p>
       <h3>Rather not install?</h3>
       <p>Take the <a data-dl="portable" href="https://github.com/idoraz1/ValTrainer/releases/latest">portable zip</a> (<span data-size="portable">209 MB</span>), unzip it anywhere and run <code>ValTrainer.exe</code>. Both versions share the same settings and stats.</p>
-      <h3>Updates</h3>
+      <h3 id="updates">Updates</h3>
       <p>The first start asks whether it may check GitHub for new versions. If you say yes, updates download while you play and install on the next start. If you say no, it stays offline.</p>
     </div>
   </div>
@@ -325,7 +325,7 @@
         <p>ValTrainer is a separate program that never interacts with the game. It doesn't read or write game memory, inject anything, simulate input or talk to Vanguard. The only thing it opens is VALORANT's settings files in <code>%LOCALAPPDATA%\VALORANT\Saved\Config</code>, read-only, whether the game is running or not.</p>
       </details>
       <details>
-        <summary>What does it send over the internet?</summary>
+        <summary id="privacy">What does it send over the internet?</summary>
         <p>Nothing, unless you allow the update check or press Send on a bug report. Your settings, stats and recordings stay in <code>%APPDATA%\ValTrainer</code>; delete that folder to reset everything. This website has no cookies, analytics or ads. The tools here remember your sens and crosshair in your own browser. The <a href="/code-signing-policy.html#privacy">privacy policy</a> has the details.</p>
       </details>
       <details>
