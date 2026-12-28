@@ -27,10 +27,14 @@
 
 ValTrainer is narrower than general aim trainers such as Aim Lab or KovaaK's: it is built only for VALORANT, using VALORANT's sensitivity math, movement, guns, agents and maps. It does not read game memory or touch VALORANT; it only reads VALORANT's settings files.
 
-## Guides
+## Free tools on this site (work in the browser, nothing to install)
 
-- [Find your VALORANT sensitivity with a blind A/B test](https://valtrainer.dev/valorant-sensitivity-finder.html)
-- [A free Aim Lab and KovaaK's alternative built for VALORANT](https://valtrainer.dev/aim-lab-alternative.html)
-- [VALORANT crosshair codes: pick, import and test a crosshair](https://valtrainer.dev/valorant-crosshair.html)
-- [VALORANT spray control: Vandal and Phantom recoil practice](https://valtrainer.dev/valorant-spray-control.html)
-- [A VALORANT warm up routine before ranked](https://valtrainer.dev/valorant-warm-up.html)
+- [VALORANT crosshair tester](https://valtrainer.dev/valorant-crosshair.html): paste any crosshair code, see where it disappears on 11 maps, edit it, shoot with it, copy the new code. Includes contrast scores for all eight preset colours.
+- [VALORANT spray patterns](https://valtrainer.dev/valorant-spray-control.html): recoil and spread for all 20 guns, mouse travel at your own sens, and spray practice. Data from valorant.gs, build 13.10.
+- [VALORANT sens converter and blind sens test](https://valtrainer.dev/valorant-sensitivity-finder.html): converts from CS2, Apex, Overwatch 2, Call of Duty, Marvel Rivals, Fortnite and Rainbow Six Siege; eDPI, cm/360 and a blind A/B test.
+- [VALORANT warm-up timer](https://valtrainer.dev/valorant-warm-up.html): a 12 or 7 minute routine.
+
+## More
+
+- [Aim Lab alternatives for VALORANT players, compared](https://valtrainer.dev/aim-lab-alternative.html)
+- [Who makes ValTrainer and where its numbers come from](https://valtrainer.dev/about.html)

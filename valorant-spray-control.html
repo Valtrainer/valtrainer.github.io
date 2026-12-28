@@ -3,319 +3,259 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VALORANT Spray Control: Vandal Recoil Practice · ValTrainer</title>
-<meta name="description" content="How VALORANT recoil works, when to tap, burst or spray, and how to practise Vandal and Phantom spray control with a live chart of every bullet.">
+<title>VALORANT Spray Patterns: All 20 Guns, Bullet by Bullet</title>
+<meta name="description" content="See any VALORANT gun's recoil pattern, how far to pull your mouse at your own sens, and practise the spray in your browser. Table for all 20 guns.">
 <link rel="canonical" href="https://valtrainer.dev/valorant-spray-control.html">
 <meta name="theme-color" content="#0f1923">
-<meta name="color-scheme" content="dark">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="ValTrainer">
-<meta property="og:title" content="VALORANT Spray Control: Vandal Recoil Practice · ValTrainer">
-<meta property="og:description" content="How VALORANT recoil works, when to tap, burst or spray, and how to practise Vandal and Phantom spray control with a live chart of every bullet.">
+<meta property="og:title" content="VALORANT Spray Patterns: All 20 Guns, Bullet by Bullet">
+<meta property="og:description" content="See any VALORANT gun's recoil pattern, how far to pull your mouse at your own sens, and practise the spray in your browser. Table for all 20 guns.">
 <meta property="og:url" content="https://valtrainer.dev/valorant-spray-control.html">
 <meta property="og:image" content="https://valtrainer.dev/media/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css">
-<script>document.documentElement.className += " js";</script>
-<script src="js/main.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/site.css">
+<script src="/js/xhair.js" defer></script>
+<script src="/js/guns.js" defer></script>
+<script src="/js/range.js" defer></script>
+<script src="/js/spray-lab.js" defer></script>
+<script src="/js/main.js" defer></script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "https://valtrainer.dev/valorant-spray-control.html#page",
-      "url": "https://valtrainer.dev/valorant-spray-control.html",
-      "name": "VALORANT Spray Control: Vandal Recoil Practice · ValTrainer",
-      "description": "How VALORANT recoil works, when to tap, burst or spray, and how to practise Vandal and Phantom spray control with a live chart of every bullet.",
-      "isPartOf": {
-        "@id": "https://valtrainer.dev/#website"
-      },
-      "about": {
-        "@id": "https://valtrainer.dev/#app"
-      },
-      "dateModified": "2026-11-28"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "ValTrainer",
-          "item": "https://valtrainer.dev/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "VALORANT spray control: Vandal and Phantom recoil practice",
-          "item": "https://valtrainer.dev/valorant-spray-control.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How do you control spray in VALORANT?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Stop moving, start on the head or upper chest, then pull the mouse down smoothly as the gun climbs and correct sideways when it drifts. At long range, tap or burst instead of spraying."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is the Vandal or the Phantom easier to spray?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The Phantom fires faster, holds 30 rounds and is usually seen as easier to spray up close. The Vandal does the same damage at every range, which rewards taps and short bursts at long range."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long should I practise spray control?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A few minutes of focused sprays a day is enough to build the habit. Short, deliberate sprays with a look at where the bullets went beat long sessions of holding the trigger."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are ValTrainer's spray patterns the real VALORANT patterns?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Since version 1.24, yes: every gun's spray pattern, bullet spread and recovery come from VALORANT's game files, as published by valorant.gs. A few values the files don't show (such as the Shorty's recoil) are estimates. Use ValTrainer to build the pull-down habit and check the feel in VALORANT's Range."
-          }
-        }
-      ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://valtrainer.dev/valorant-spray-control.html#page",
+   "url": "https://valtrainer.dev/valorant-spray-control.html",
+   "name": "VALORANT Spray Patterns: All 20 Guns, Bullet by Bullet",
+   "description": "See any VALORANT gun's recoil pattern, how far to pull your mouse at your own sens, and practise the spray in your browser. Table for all 20 guns.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://valtrainer.dev/#website"
+   },
+   "author": {
+    "@id": "https://valtrainer.dev/#author"
+   },
+   "datePublished": "2026-11-19",
+   "dateModified": "2026-12-28",
+   "mainEntity": {
+    "@type": "WebApplication",
+    "name": "VALORANT spray pattern trainer",
+    "url": "https://valtrainer.dev/valorant-spray-control.html",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "isAccessibleForFree": true,
+    "offers": {
+     "@type": "Offer",
+     "price": "0",
+     "priceCurrency": "USD"
     }
-  ]
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://valtrainer.dev/#author",
+   "name": "idoraz1",
+   "url": "https://github.com/idoraz1"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "ValTrainer",
+     "item": "https://valtrainer.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "VALORANT spray patterns",
+     "item": "https://valtrainer.dev/valorant-spray-control.html"
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="ValTrainer home">
-      <img src="favicon-32.png" alt="" width="32" height="32">
-      <span><b>VAL</b>TRAINER</span>
-    </a>
+    <a class="brand" href="/" aria-label="ValTrainer home"><img src="/favicon-32.png" alt="" width="32" height="32"><span><b>Val</b>Trainer</span></a>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="/#features">Features</a></li>
-        <li><a href="/#drills">Drills</a></li>
-        <li class="nav-guides">
-          <details>
-            <summary>Guides</summary>
-            <ul class="nav-menu">
-              <li><a href="/valorant-sensitivity-finder.html">Sens Finder</a></li>
-              <li><a href="/valorant-crosshair.html">Crosshair codes</a></li>
-              <li><a href="/valorant-spray-control.html" aria-current="page">Spray control</a></li>
-              <li><a href="/valorant-warm-up.html">Warm-up</a></li>
-              <li><a href="/aim-lab-alternative.html">Aim Lab alternative</a></li>
-              <li class="nav-menu-all"><a href="/#guides">All guides and gear</a></li>
-            </ul>
-          </details>
-        </li>
-        <li><a href="/#gear">Gear</a></li>
-        <li><a href="/#faq">FAQ</a></li>
-        <li class="nav-wide"><a href="/#changelog">Changelog</a></li>
+        <li><a href="/valorant-crosshair.html">Crosshair</a></li>
+        <li><a href="/valorant-spray-control.html" aria-current="page">Spray</a></li>
+        <li><a href="/valorant-sensitivity-finder.html">Sensitivity</a></li>
+        <li><a href="/valorant-warm-up.html">Warm-up</a></li>
+        <li><a href="/aim-lab-alternative.html">Compare</a></li>
+        <li><a href="/about.html">About</a></li>
         <li><a href="https://discord.gg/Y6UKUX89C8">Discord</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer">GitHub</a></li>
       </ul>
     </nav>
-    <a class="gh-link" href="https://github.com/idoraz1/ValTrainer" aria-label="ValTrainer on GitHub">
-      <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-    </a>
-    <a class="btn btn-primary btn-sm" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download</a>
+    <a class="btn btn-get btn-sm" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download</a>
   </div>
 </header>
 
 <main id="main">
+<div class="wrap">
+  <header class="page-head">
+    <h1>VALORANT spray patterns, all 20 guns</h1>
+    <p>Pick a gun to see where its bullets go if you don't pull, and how many centimetres of mouse it takes at your sens. Then hold the trigger yourself and lay your pull over the gun's.</p>
+  </header>
 
-<section class="section policy lp" aria-labelledby="lp-title">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="kicker"><a href="/">ValTrainer</a> · Spray control</p>
-      <h1 id="lp-title">VALORANT spray control: Vandal and Phantom recoil practice</h1>
-      <p>Good spray control wins the fights where a one-tap didn't land: the retake, the double peek, the enemy who walks out close. It is a habit you can build in a few minutes a day. Here is how VALORANT recoil behaves, when to spray at all, and how to practise it, with or without ValTrainer.</p>
-    </header>
+  <div class="spray">
+    <div>
+      <div class="sheet" id="sheet">
+        <canvas id="target" role="img" aria-label="Paper target with the chosen gun's bullets"></canvas>
+        <canvas id="pull" role="img" aria-label="Mouse travel the spray needs, bullet by bullet"></canvas>
+      </div>
+      <div class="range" id="spray-range" hidden><canvas id="range" aria-label="Practice range"></canvas></div>
+      <p class="verdict" id="say" role="status" style="margin:1rem 0">Pick a gun to draw its pattern. The chart needs JavaScript; the table below doesn't.</p>
+      <div class="lab-bar">
+        <button class="btn btn-play" id="try" type="button">Spray it yourself</button>
+        <button class="btn btn-line" id="play" type="button">Fire at real speed</button>
+        <label class="field" style="grid-auto-flow:column;align-items:center" for="dist">Distance <input type="range" id="dist" min="5" max="40" step="5" value="10" style="width:8rem"> <output id="dist-out" for="dist" style="min-width:3rem">10 m</output></label>
+        <label class="field" style="grid-auto-flow:column;align-items:center">Sens <input type="text" id="sens" inputmode="decimal" autocomplete="off" style="width:4.6rem"></label>
+        <label class="field" style="grid-auto-flow:column;align-items:center">DPI <input type="text" id="dpi" inputmode="numeric" autocomplete="off" style="width:4.6rem"></label>
+      </div>
+      <p class="note" id="touch-note" hidden style="margin-top:.8rem">Spraying it yourself needs a mouse. Open this page on your PC for that part.</p>
+      <h2 id="name" style="font-size:1.5rem;margin:1.6rem 0 .3rem">Vandal</h2>
+      <dl class="facts" id="facts"></dl>
+    </div>
+    <div class="guns" id="guns"></div>
+  </div>
+</div>
 
-    <div class="policy-body">
-      <figure class="shot shot-accent">
-        <div class="frame"><img src="media/clip-spray.jpg" data-fallback="img/drill-spray.webp" width="1280" height="720" loading="lazy" decoding="async"
-          alt="ValTrainer's Vandal Spray drill at 15 metres: a live spray chart shows 12 of 12 bullets on the target and the gun's raw recoil pattern in grey."></div>
-        <figcaption>Vandal Spray: the live chart shows where each bullet lands while you hold the trigger.</figcaption>
-      </figure>
-
-      <section class="panel" aria-labelledby="how">
-        <h2 id="how">How recoil works in VALORANT</h2>
-        <ul class="ticks">
-          <li><b>Stop before you shoot.</b> Rifles are very accurate on the first bullet when you are standing still.
-            Running makes them wildly inaccurate, which is why counter-strafing (tapping the opposite key to stop) matters
-            as much as the spray itself.</li>
-          <li><b>The spray climbs, then drifts.</b> Hold the trigger and the bullets rise for the first several rounds,
-            then wander sideways while the spread grows. The first bullets matter most.</li>
-          <li><b>Let go and it resets.</b> Release the trigger and the recoil recovers after a short pause. A single tap
-            recovers quickly; a full spray takes longer.</li>
-          <li><b>Two rifles, two styles.</b> The Vandal fires 9.75 rounds per second from a 25-round magazine and does the
-            same damage at every range. The Phantom fires 11 rounds per second from a 30-round magazine, with damage that
-            drops off at range.</li>
-        </ul>
-      </section>
-
-      <section class="panel" aria-labelledby="when">
-        <h2 id="when">Tap, burst or spray: when to use each</h2>
-        <ul class="ticks">
-          <li><b>Long range:</b> tap. Make the first bullet count, then wait for the recoil to reset before the next one.</li>
-          <li><b>Medium range:</b> short bursts of two to four bullets, aimed at the head.</li>
-          <li><b>Close range, or several enemies:</b> spray, pulling down to keep the bullets on the upper body and head.</li>
-        </ul>
-        <p>Most missed sprays are really missed first shots: the crosshair was too low, or you were still moving. Fix the
-          start and the spray gets easier.</p>
-      </section>
-
-      <section class="panel" aria-labelledby="practice">
-        <h2 id="practice">How to practise Vandal spray control</h2>
-        <ol class="ticks">
-          <li><b>Learn the shape.</b> In the Range or a custom game, spray at a wall from about 10 metres without
-            touching the mouse. Look at the bullet holes: that is what you are pulling against.</li>
-          <li><b>Start short.</b> Spray 5 bullets and pull down so they land in one tight group. Then 8, then 12. Only add
-            bullets when the shorter spray is consistent.</li>
-          <li><b>Pull smoothly.</b> The pull-down is one steady motion that starts with the first bullets, not a late jerk.
-            Pulling too far is as common as not pulling enough.</li>
-          <li><b>Correct the drift.</b> Once the climb is under control, watch which way the later bullets wander and
-            lean the other way.</li>
-          <li><b>Move to targets.</b> Spray at bots, then practise spray transfers: kill one target and drag to the next
-            without letting go.</li>
-          <li><b>Check, then repeat.</b> Look at where your bullets went after every spray. Feedback is what turns
-            practice into a habit.</li>
-        </ol>
-        <p>The same steps work for the Phantom and the other automatic guns; only the shape and timing change.</p>
-      </section>
-
-      <section class="panel" aria-labelledby="vt">
-        <h2 id="vt">Recoil practice in ValTrainer</h2>
-        <p><a href="/">ValTrainer</a> is a free aim trainer for VALORANT players that uses your own sensitivity, crosshair
-          and keybinds. Its recoil drills:</p>
-        <ul class="ticks">
-          <li><b>Vandal Spray and Phantom Spray.</b> Spray a standing agent and keep the whole spray on the body. A live
-            spray chart draws every bullet (head, body or miss) against the target while you hold the trigger, with the
-            gun's raw pattern in grey, and keeps the last spray on screen afterwards. Coaching tips such as "pull down
-            more" or "counter the drift to the left" follow each spray.</li>
-          <li><b>Tiers that grow with you.</b> The distance and the spray length that counts go from 8 metres and 5
-            bullets on Rookie (Iron–Bronze) to 25 metres and 25 bullets on Pro (Radiant), with the Phantom asking for a
-            few more bullets.</li>
-          <li><b>Spray Transfer.</b> Kill every agent in one continuous spray, with any full-auto gun from the Spectre
-            to the Odin.</li>
-          <li><b>Long-range Taps</b> (tiny heads at 30–50 m with the Vandal and a ring that shows when the recoil has
-            reset), <b>Sheriff One-Taps</b> and a <b>Counter-Strafe</b> drill for the first shot.</li>
-          <li><b>An aim coach</b> that rates your spray as one of 8 skills and flags a late pull-down, with the drills to fix it.</li>
-        </ul>
-        <p>All 20 guns use VALORANT's numbers for fire rate, magazine and damage by range. Since version 1.24, every
-          gun's spray pattern, bullet spread and recovery come from VALORANT's game files, as published by <a href="https://valorant.gs">valorant.gs</a>,
-          so the Vandal kicks up 7.6° by its 8th bullet like in the game. For first shots, a <a href="valorant-crosshair.html">crosshair you can see on every
-          map</a> helps, and spray practice fits well at the end of a <a href="valorant-warm-up.html">warm-up</a>.</p>
-      </section>
-
-      <section class="panel faq" aria-labelledby="lp-faq">
-        <h2 id="lp-faq">Questions</h2>
-        <details>
-          <summary>How do you control spray in VALORANT?</summary>
-          <div class="answer"><p>Stop moving, start on the head or upper chest, then pull the mouse down smoothly as the gun climbs and correct sideways when it drifts. At long range, tap or burst instead of spraying.</p></div>
-        </details>
-        <details>
-          <summary>Is the Vandal or the Phantom easier to spray?</summary>
-          <div class="answer"><p>The Phantom fires faster, holds 30 rounds and is usually seen as easier to spray up close. The Vandal does the same damage at every range, which rewards taps and short bursts at long range.</p></div>
-        </details>
-        <details>
-          <summary>How long should I practise spray control?</summary>
-          <div class="answer"><p>A few minutes of focused sprays a day is enough to build the habit. Short, deliberate sprays with a look at where the bullets went beat long sessions of holding the trigger.</p></div>
-        </details>
-        <details>
-          <summary>Are ValTrainer's spray patterns the real VALORANT patterns?</summary>
-          <div class="answer"><p>Since version 1.24, yes: every gun's spray pattern, bullet spread and recovery come from VALORANT's game files, as published by <a href="https://valorant.gs">valorant.gs</a>. A few values the files don't show (such as the Shorty's recoil) are estimates. Use ValTrainer to build the pull-down habit and check the feel in VALORANT's Range.</p></div>
-        </details>
-      </section>
-      <section class="panel" aria-labelledby="more">
-        <h2 id="more">More guides for VALORANT players</h2>
-        <ul class="ticks">
-          <li><a href="valorant-crosshair.html">VALORANT crosshair codes: pick, import and test a crosshair</a></li>
-          <li><a href="valorant-warm-up.html">A VALORANT warm up routine before ranked</a></li>
-          <li><a href="valorant-sensitivity-finder.html">Find your VALORANT sensitivity with a blind A/B test</a></li>
-          <li><a href="aim-lab-alternative.html">A free Aim Lab and KovaaK's alternative built for VALORANT</a></li>
-          <li><a href="/">ValTrainer home: every drill, the aim coach and the FAQ</a></li>
-        </ul>
-      </section>
-      <section class="panel lp-cta" aria-label="Download">
-        <h2>Get ValTrainer</h2>
-        <p>Free, open source, no account. Windows 10 and 11.</p>
-        <p><a class="btn btn-primary" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download for Windows</a>
-          <a class="btn btn-ghost" href="/#install">Install help</a></p>
-        <p class="small">Or in a terminal: <code>winget install Valtrainer.ValTrainer</code> · Also on
-          <a href="https://idoraz1.itch.io/valtrainer">itch.io</a> · Questions? <a href="https://discord.gg/Y6UKUX89C8">Discord</a></p>
-      </section>
+<section class="block" aria-labelledby="learn-t">
+  <div class="wrap split">
+    <div>
+      <h2 id="learn-t">The climb is over sooner than you think</h2>
+      <p>The Vandal kicks up 7.6° in its first 8 bullets, then almost stops. The other 17 bullets add less than one degree. The Phantom does the same: 6.4° by bullet 8 and about 0.7° after that.</p>
+      <p>So a spray is one pull, not a long drag. At 0.35 sens and 800 DPI the Vandal needs about 1 cm of mouse in the first 0.7 seconds, and then you hold still. Keep pulling after that and your spray ends in the floor.</p>
+    </div>
+    <div>
+      <h2>Vandal and Phantom ask for the same hand speed</h2>
+      <p>The Vandal kicks harder per bullet and the Phantom fires faster. Per second they come out nearly equal over the first ten bullets: 8.2° for the Vandal, 8.3° for the Phantom. If you can pull one, you can pull the other.</p>
+      <p>They do drift to opposite sides first: the Vandal to the left, the Phantom to the right. In our model a spray can swap sides later on, so learn the pull down and correct the rest by eye.</p>
     </div>
   </div>
 </section>
 
+<section class="block paper" aria-labelledby="table-t">
+  <div class="wrap">
+    <h2 id="table-t">Recoil and spread for every gun</h2>
+    <div class="prose"><p>The two distance columns answer a simple question: standing still with your crosshair dead centre, how far away does the first bullet <em>always</em> hit a head? Past that, some of your perfect shots miss, and it isn't your fault. The Vandal's limit is 32 m from the hip and 51 m aiming down sights.</p></div>
+    <div class="scroll"><table>
+      <caption>Climb is how far the gun has kicked up when that bullet leaves, if you don't pull. Only for guns that fire while you hold.</caption>
+      <thead><tr><th scope="col">Gun</th><th scope="col" class="n">Bullets a second</th><th scope="col" class="n">Magazine</th><th scope="col" class="n">First bullet error</th><th scope="col" class="n">Sure head up to (m)</th><th scope="col" class="n">Aiming down sights (m)</th><th scope="col" class="n">Climb, bullet 5</th><th scope="col" class="n">Climb, bullet 10</th><th scope="col" class="n">Resets in</th></tr></thead>
+      <tbody>
+<tr class="grp"><th scope="colgroup" colspan="9">Sidearms</th></tr>
+          <tr><th scope="row">Classic</th><td class="n">6.8</td><td class="n">12</td><td class="n">0.4°</td><td class="n">20</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">0.3 s</td></tr>
+          <tr><th scope="row">Shorty</th><td class="n">3</td><td class="n">2</td><td class="n">pellets</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">0.35 s</td></tr>
+          <tr><th scope="row">Frenzy</th><td class="n">10</td><td class="n">15</td><td class="n">0.65°</td><td class="n">12</td><td class="n">-</td><td class="n">5.5°</td><td class="n">5.5°</td><td class="n">0.45 s</td></tr>
+          <tr><th scope="row">Ghost</th><td class="n">6.8</td><td class="n">13</td><td class="n">0.3°</td><td class="n">27</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">0.3 s</td></tr>
+          <tr><th scope="row">Bandit</th><td class="n">5.1</td><td class="n">8</td><td class="n">0.275°</td><td class="n">29</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">0.4 s</td></tr>
+          <tr><th scope="row">Sheriff</th><td class="n">4</td><td class="n">6</td><td class="n">0.25°</td><td class="n">32</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">0.5 s</td></tr>
+          <tr class="grp"><th scope="colgroup" colspan="9">SMGs</th></tr>
+          <tr><th scope="row">Stinger</th><td class="n">16</td><td class="n">20</td><td class="n">0.65°</td><td class="n">12</td><td class="n">23</td><td class="n">3.3°</td><td class="n">7.4°</td><td class="n">0.45 s</td></tr>
+          <tr><th scope="row">Spectre</th><td class="n">13.3</td><td class="n">30</td><td class="n">0.4°</td><td class="n">20</td><td class="n">32</td><td class="n">1.8°</td><td class="n">5.0°</td><td class="n">0.45 s</td></tr>
+          <tr class="grp"><th scope="colgroup" colspan="9">Shotguns</th></tr>
+          <tr><th scope="row">Bucky</th><td class="n">1.1</td><td class="n">5</td><td class="n">pellets</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">0.8 s</td></tr>
+          <tr><th scope="row">Judge</th><td class="n">3.5</td><td class="n">5</td><td class="n">pellets</td><td class="n">-</td><td class="n">-</td><td class="n">2.1°</td><td class="n">-</td><td class="n">0.4 s</td></tr>
+          <tr class="grp"><th scope="colgroup" colspan="9">Rifles</th></tr>
+          <tr><th scope="row">Bulldog</th><td class="n">10</td><td class="n">24</td><td class="n">0.3°</td><td class="n">27</td><td class="n">-</td><td class="n">2.7°</td><td class="n">6.0°</td><td class="n">0.35 s</td></tr>
+          <tr><th scope="row">Guardian</th><td class="n">5.3</td><td class="n">12</td><td class="n">0.1°</td><td class="n">80</td><td class="n">any range</td><td class="n">-</td><td class="n">-</td><td class="n">0.295 s</td></tr>
+          <tr><th scope="row">Phantom</th><td class="n">11</td><td class="n">30</td><td class="n">0.2°</td><td class="n">40</td><td class="n">73</td><td class="n">3.0°</td><td class="n">6.8°</td><td class="n">0.35 s</td></tr>
+          <tr><th scope="row">Vandal</th><td class="n">9.8</td><td class="n">25</td><td class="n">0.25°</td><td class="n">32</td><td class="n">51</td><td class="n">3.6°</td><td class="n">7.5°</td><td class="n">0.375 s</td></tr>
+          <tr><th scope="row">Warden</th><td class="n">6.5</td><td class="n">18</td><td class="n">0.15°</td><td class="n">53</td><td class="n">150+</td><td class="n">3.2°</td><td class="n">7.5°</td><td class="n">0.4 s</td></tr>
+          <tr class="grp"><th scope="colgroup" colspan="9">Snipers</th></tr>
+          <tr><th scope="row">Marshal</th><td class="n">1.5</td><td class="n">5</td><td class="n">1°</td><td class="n">8</td><td class="n">any range</td><td class="n">-</td><td class="n">-</td><td class="n">0.65 s</td></tr>
+          <tr><th scope="row">Outlaw</th><td class="n">2.8</td><td class="n">2</td><td class="n">3.5°</td><td class="n">2</td><td class="n">any range</td><td class="n">-</td><td class="n">-</td><td class="n">0.15 s</td></tr>
+          <tr><th scope="row">Operator</th><td class="n">0.6</td><td class="n">5</td><td class="n">5°</td><td class="n">2</td><td class="n">any range</td><td class="n">-</td><td class="n">-</td><td class="n">1.6 s</td></tr>
+          <tr class="grp"><th scope="colgroup" colspan="9">Machine guns</th></tr>
+          <tr><th scope="row">Ares</th><td class="n">13</td><td class="n">50</td><td class="n">1°</td><td class="n">8</td><td class="n">9</td><td class="n">2.7°</td><td class="n">6.0°</td><td class="n">0.65 s</td></tr>
+          <tr><th scope="row">Odin</th><td class="n">12</td><td class="n">100</td><td class="n">0.8°</td><td class="n">10</td><td class="n">10</td><td class="n">2.5°</td><td class="n">6.1°</td><td class="n">0.65 s</td></tr>
+      </tbody>
+    </table></div>
+    <div class="prose" style="margin-top:1.4rem">
+      <p class="note">Recoil, spread and recovery are VALORANT's own numbers for build 13.10, as published by <a href="https://valorant.gs" rel="noopener">valorant.gs</a>. We worked out the distances from them, with a head 28 cm wide. A few values the files leave out, such as the Shorty's recoil, are our estimates. If a patch changes a gun, trust the Range over this table.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="when-t">
+  <div class="wrap split">
+    <div>
+      <h2 id="when-t">When to stop spraying</h2>
+      <p>By its sixth bullet a standing Vandal can miss by a full degree in any direction. That's 17 cm at 10 m, more than a head's half-width, and 52 cm at 30 m, wider than a body. No pull fixes that part.</p>
+      <p>Up close, spray. Around 20 m, fire two or three and let go: the gun is back to its first-bullet accuracy after 0.375 seconds. Further out, one bullet at a time.</p>
+      <p>All of it assumes you've stopped. Running adds about 6° of error to a rifle, which makes the best pull in the world useless.</p>
+    </div>
+    <div>
+      <h2>A way to learn it in a week</h2>
+      <ol>
+        <li>Set 10 m, pick the gun you buy most, and spray without touching the mouse. That's the shape.</li>
+        <li>Spray only 8 bullets. Your red line should lie on the dark one. Ten tries a day is enough.</li>
+        <li>When 8 bullets hold together, let the rest of the magazine follow without pulling more.</li>
+        <li>Move to 15 and 20 m, then do it on targets that move.</li>
+      </ol>
+      <p>Step 4 is where a web page runs out. ValTrainer's spray drills use your own crosshair and keybinds, move the target, chain sprays across several bots and keep every spray so you can compare this week with last week.</p>
+    </div>
+  </div>
+</section>
+<section class="get" aria-label="Download ValTrainer">
+  <div class="wrap">
+    <p>Vandal Spray, Phantom Spray and Spray Transfer for all 20 guns, with a chart of every bullet you fire. Free, open source, no account.</p>
+    <a class="btn btn-get" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download for Windows <small><span data-version-label>v1.29.0</span>, <span data-size="setup">169 MB</span></small></a>
+  </div>
+</section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="foot">
       <div>
-        <a class="brand" href="/" aria-label="ValTrainer home"><img src="favicon-32.png" alt="" width="32" height="32" loading="lazy"><span><b>VAL</b>TRAINER</span></a>
-        <p style="margin-top:1rem">A free, open-source aim, movement and utility trainer for VALORANT players.</p>
+        <a class="brand" href="/"><img src="/favicon-32.png" alt="" width="32" height="32" loading="lazy"><span><b>Val</b>Trainer</span></a>
+        <p style="margin-top:1rem">A free, open-source aim, movement and utility trainer for VALORANT players on Windows.</p>
       </div>
-      <nav aria-labelledby="f-get">
-        <h2 id="f-get">GET IT</h2>
-        <ul>
-          <li><a data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download (Setup.exe)</a></li>
-          <li><a data-dl="portable" href="https://github.com/idoraz1/ValTrainer/releases/latest">Portable.zip</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/releases">All releases</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CHANGELOG.md">Changelog</a></li>
-        </ul>
-      </nav>
-      <nav aria-labelledby="f-help">
-        <h2 id="f-help">HELP</h2>
-        <ul>
-          <li><a href="/#install">Install guide</a></li>
-          <li><a href="/#faq">FAQ</a></li>
-          <li><a href="code-signing-policy.html#privacy">Privacy</a></li>
-          <li><a href="valorant-sensitivity-finder.html">VALORANT sensitivity finder</a></li>
-          <li><a href="aim-lab-alternative.html">Aim Lab / KovaaK's alternative</a></li>
-          <li><a href="valorant-crosshair.html">VALORANT crosshair codes</a></li>
-          <li><a href="valorant-spray-control.html">VALORANT spray control</a></li>
-          <li><a href="valorant-warm-up.html">VALORANT warm-up routine</a></li>
-          <li><a href="code-signing-policy.html">Code signing policy</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/issues/new/choose">Report a bug or suggest a drill</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/SECURITY.md">Security policy</a></li>
-        </ul>
-      </nav>
-      <nav aria-labelledby="f-src">
-        <h2 id="f-src">OPEN SOURCE</h2>
-        <ul>
-          <li><a href="https://github.com/idoraz1/ValTrainer">GitHub repository</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CONTRIBUTING.md">Contributing</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/LICENSE">License (GPL-3.0-or-later)</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/ValTrainerGodot/CREDITS.md">Credits</a></li>
-        </ul>
-      </nav>
+      <nav aria-labelledby="f-tools"><h2 id="f-tools">Free tools</h2><ul>
+        <li><a href="/valorant-crosshair.html">VALORANT crosshair tester</a></li>
+        <li><a href="/valorant-spray-control.html">VALORANT spray patterns</a></li>
+        <li><a href="/valorant-sensitivity-finder.html">VALORANT sens converter</a></li>
+        <li><a href="/valorant-warm-up.html">VALORANT warm-up timer</a></li>
+      </ul></nav>
+      <nav aria-labelledby="f-get"><h2 id="f-get">Get it</h2><ul>
+        <li><a data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Installer</a></li>
+        <li><a data-dl="portable" href="https://github.com/idoraz1/ValTrainer/releases/latest">Portable zip</a></li>
+        <li><a href="https://idoraz1.itch.io/valtrainer">itch.io</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CHANGELOG.md">Changelog</a></li>
+        <li><a href="/#install">Install help</a></li>
+      </ul></nav>
+      <nav aria-labelledby="f-proj"><h2 id="f-proj">Project</h2><ul>
+        <li><a href="/about.html">About and how we measure</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer">Source code</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer/issues/new/choose">Report a bug</a></li>
+        <li><a href="/code-signing-policy.html#privacy">Privacy</a></li>
+        <li><a href="/code-signing-policy.html">Code signing policy</a></li>
+        <li><a href="https://ko-fi.com/idoraz1">Support on Ko-fi</a></li>
+        <li><a href="https://buymeacoffee.com/idoraz1">Buy Me a Coffee</a></li>
+      </ul></nav>
     </div>
     <div class="legal">
-      <p>Copyright © 2026 ValTrainer contributors. ValTrainer is free software under the GNU General Public License,
-        version 3 or (at your option) any later version. It is distributed in the hope that it will be useful, but without any warranty.</p>
-      <p>ValTrainer uses no Riot art, audio or models. ValTrainer is fan-made and is not endorsed by or affiliated with
-        Riot Games. VALORANT and its agent and map names are trademarks of Riot Games, Inc.</p>
+      <p>Copyright © 2026 ValTrainer contributors. Free software under the GNU General Public License, version 3 or (at your option) any later version, without any warranty.</p>
+      <p>ValTrainer is fan-made and is not endorsed by or affiliated with Riot Games. It uses no Riot art, audio or models. VALORANT and its agent and map names are trademarks of Riot Games, Inc.</p>
     </div>
   </div>
 </footer>

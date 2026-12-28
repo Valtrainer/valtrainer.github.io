@@ -3,324 +3,282 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VALORANT Crosshair Codes: Test and Find Yours · ValTrainer</title>
-<meta name="description" content="How VALORANT crosshair codes work, what makes a crosshair easy to see, and how to test crosshairs in real drills before you take one into ranked.">
+<title>VALORANT Crosshair Tester: Check Any Code on 11 Maps</title>
+<meta name="description" content="Paste a VALORANT crosshair code, see where it disappears on 11 maps, change it, shoot with it and copy the new code. Plus all eight colours, measured.">
 <link rel="canonical" href="https://valtrainer.dev/valorant-crosshair.html">
 <meta name="theme-color" content="#0f1923">
-<meta name="color-scheme" content="dark">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="ValTrainer">
-<meta property="og:title" content="VALORANT Crosshair Codes: Test and Find Yours · ValTrainer">
-<meta property="og:description" content="How VALORANT crosshair codes work, what makes a crosshair easy to see, and how to test crosshairs in real drills before you take one into ranked.">
+<meta property="og:title" content="VALORANT Crosshair Tester: Check Any Code on 11 Maps">
+<meta property="og:description" content="Paste a VALORANT crosshair code, see where it disappears on 11 maps, change it, shoot with it and copy the new code. Plus all eight colours, measured.">
 <meta property="og:url" content="https://valtrainer.dev/valorant-crosshair.html">
 <meta property="og:image" content="https://valtrainer.dev/media/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css">
-<script>document.documentElement.className += " js";</script>
-<script src="js/main.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/site.css">
+<script src="/js/xhair.js" defer></script>
+<script src="/js/range.js" defer></script>
+<script src="/js/crosshair-lab.js" defer></script>
+<script src="/js/main.js" defer></script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "https://valtrainer.dev/valorant-crosshair.html#page",
-      "url": "https://valtrainer.dev/valorant-crosshair.html",
-      "name": "VALORANT Crosshair Codes: Test and Find Yours · ValTrainer",
-      "description": "How VALORANT crosshair codes work, what makes a crosshair easy to see, and how to test crosshairs in real drills before you take one into ranked.",
-      "isPartOf": {
-        "@id": "https://valtrainer.dev/#website"
-      },
-      "about": {
-        "@id": "https://valtrainer.dev/#app"
-      },
-      "dateModified": "2026-11-19"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "ValTrainer",
-          "item": "https://valtrainer.dev/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "VALORANT crosshair codes: pick, import and test a crosshair",
-          "item": "https://valtrainer.dev/valorant-crosshair.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How do I import a crosshair code in VALORANT?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Open Settings → Crosshair in VALORANT, choose Import Profile Code, paste the code and save it as a profile. The code changes only the crosshair, nothing else."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the best crosshair colour in VALORANT?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "There is no single best colour. Bright green, cyan and yellow are common picks; choose one that stands out on the maps you play and is not your enemy highlight colour."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I test a crosshair code without changing my VALORANT settings?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Paste the code into ValTrainer (Settings → Crosshair) and switch to it in any drill. ValTrainer only reads VALORANT's settings files and never changes them."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does a crosshair really matter?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A crosshair will not fix your aim, but one you can see clearly on every map makes small targets and crosshair placement easier. Once it is clear, stop changing it."
-          }
-        }
-      ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://valtrainer.dev/valorant-crosshair.html#page",
+   "url": "https://valtrainer.dev/valorant-crosshair.html",
+   "name": "VALORANT Crosshair Tester: Check Any Code on 11 Maps",
+   "description": "Paste a VALORANT crosshair code, see where it disappears on 11 maps, change it, shoot with it and copy the new code. Plus all eight colours, measured.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://valtrainer.dev/#website"
+   },
+   "author": {
+    "@id": "https://valtrainer.dev/#author"
+   },
+   "datePublished": "2026-11-19",
+   "dateModified": "2026-12-28",
+   "mainEntity": {
+    "@type": "WebApplication",
+    "name": "VALORANT crosshair tester",
+    "url": "https://valtrainer.dev/valorant-crosshair.html",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "isAccessibleForFree": true,
+    "offers": {
+     "@type": "Offer",
+     "price": "0",
+     "priceCurrency": "USD"
     }
-  ]
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://valtrainer.dev/#author",
+   "name": "idoraz1",
+   "url": "https://github.com/idoraz1"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "ValTrainer",
+     "item": "https://valtrainer.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "VALORANT crosshair tester",
+     "item": "https://valtrainer.dev/valorant-crosshair.html"
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="ValTrainer home">
-      <img src="favicon-32.png" alt="" width="32" height="32">
-      <span><b>VAL</b>TRAINER</span>
-    </a>
+    <a class="brand" href="/" aria-label="ValTrainer home"><img src="/favicon-32.png" alt="" width="32" height="32"><span><b>Val</b>Trainer</span></a>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="/#features">Features</a></li>
-        <li><a href="/#drills">Drills</a></li>
-        <li class="nav-guides">
-          <details>
-            <summary>Guides</summary>
-            <ul class="nav-menu">
-              <li><a href="/valorant-sensitivity-finder.html">Sens Finder</a></li>
-              <li><a href="/valorant-crosshair.html" aria-current="page">Crosshair codes</a></li>
-              <li><a href="/valorant-spray-control.html">Spray control</a></li>
-              <li><a href="/valorant-warm-up.html">Warm-up</a></li>
-              <li><a href="/aim-lab-alternative.html">Aim Lab alternative</a></li>
-              <li class="nav-menu-all"><a href="/#guides">All guides and gear</a></li>
-            </ul>
-          </details>
-        </li>
-        <li><a href="/#gear">Gear</a></li>
-        <li><a href="/#faq">FAQ</a></li>
-        <li class="nav-wide"><a href="/#changelog">Changelog</a></li>
+        <li><a href="/valorant-crosshair.html" aria-current="page">Crosshair</a></li>
+        <li><a href="/valorant-spray-control.html">Spray</a></li>
+        <li><a href="/valorant-sensitivity-finder.html">Sensitivity</a></li>
+        <li><a href="/valorant-warm-up.html">Warm-up</a></li>
+        <li><a href="/aim-lab-alternative.html">Compare</a></li>
+        <li><a href="/about.html">About</a></li>
         <li><a href="https://discord.gg/Y6UKUX89C8">Discord</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer">GitHub</a></li>
       </ul>
     </nav>
-    <a class="gh-link" href="https://github.com/idoraz1/ValTrainer" aria-label="ValTrainer on GitHub">
-      <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-    </a>
-    <a class="btn btn-primary btn-sm" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download</a>
+    <a class="btn btn-get btn-sm" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download</a>
   </div>
 </header>
 
 <main id="main">
+<div class="wrap">
+  <header class="page-head">
+    <h1>VALORANT crosshair tester</h1>
+    <p>Paste a crosshair code and see where it disappears. Every map gets a bar for its weakest spot, and you can shoot with the crosshair before you take it into a match.</p>
+  </header>
 
-<section class="section policy lp" aria-labelledby="lp-title">
+  <div id="lab">
+    <label class="field" for="code">Crosshair code
+      <input class="code" type="text" id="code" spellcheck="false" autocomplete="off" value="0;P;c;1;h;0;0l;4;0o;2;0a;1;0f;0;1b;0"></label>
+    <p class="err" id="code-err" role="alert"></p>
+
+    <div class="lab" style="margin-top:1rem">
+      <div class="lab-view">
+        <div class="range" id="lab-range">
+          <canvas id="range" role="img" aria-label="The crosshair at its real size in a room painted in the chosen map's colours"></canvas>
+          <canvas class="loupe" id="loupe" aria-hidden="true"></canvas>
+        </div>
+        <div class="lab-bar">
+          <label class="field" id="sens-field" style="grid-auto-flow:column;align-items:center">Your sens <input type="text" id="sens" inputmode="decimal" autocomplete="off" style="width:5.5rem"></label>
+          <button class="btn btn-play" id="shoot" type="button">Shoot 10 heads with it</button>
+          <p id="shoot-msg" role="status" style="margin:0;flex:1 1 16rem"></p>
+        </div>
+      </div>
+      <div class="paper" style="padding:1.1rem 1rem">
+        <p class="verdict" id="verdict" role="status" style="margin-bottom:.9rem"></p>
+        <div class="maps" id="maps" role="group" aria-label="Show the crosshair on a map's colours"></div>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:2rem">
+      <div class="lab-side">
+        <div><p class="field" style="margin-bottom:.5rem">Colour</p><div class="swatches" id="swatches"></div></div>
+        <div><p class="field" style="margin-bottom:.5rem">Your enemy highlight in VALORANT</p>
+          <div class="seg"><button type="button" data-enemy="red">Red</button><button type="button" data-enemy="yellow">Yellow</button><button type="button" data-enemy="purple">Purple</button></div></div>
+        <div class="lab-bar" style="margin:0"><button class="btn btn-line btn-sm" id="fix-color" type="button">Try green</button><button class="btn btn-line btn-sm" id="fix-outline" type="button">Add a solid outline</button></div>
+      </div>
+      <div>
+        <div class="sliders" id="sliders"></div>
+        <div class="cmd" style="margin:1.4rem 0 0;max-width:none"><code id="out">0</code><button type="button" id="copy">Copy code</button></div>
+        <p class="note" style="margin-top:.6rem">In VALORANT: Settings, Crosshair, Import Profile Code. Save it as a new profile so your old one stays.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="block" aria-labelledby="shapes-t">
   <div class="wrap">
-    <header class="sec-head">
-      <p class="kicker"><a href="/">ValTrainer</a> · Crosshair</p>
-      <h1 id="lp-title">VALORANT crosshair codes: pick, import and test a crosshair</h1>
-      <p>A crosshair code lets you copy any VALORANT crosshair in seconds, which is why there are thousands of them online. The hard part is knowing which one you actually see and shoot best with. This guide covers how codes work, what makes a crosshair good, and how to test one properly, with or without ValTrainer.</p>
-    </header>
+    <h2 id="shapes-t">Codes to start from</h2>
+    <p class="dim" style="max-width:43rem">VALORANT has no circle or square setting. The ones people share are four very short, very thick lines pushed together. Click a shape to load its code above.</p>
+    <ul class="shapes">
+<li><button type="button" data-shape="0;P;c;1;h;0;0l;4;0o;2;0a;1;0f;0;1b;0"><canvas aria-hidden="true"></canvas>Small cross<small>Four short lines, 2 px gap</small></button></li>
+      <li><button type="button" data-shape="0;P;c;1;h;0;0l;3;0o;0;0a;1;0f;0;1b;0"><canvas aria-hidden="true"></canvas>Closed plus<small>One solid point, easy to find</small></button></li>
+      <li><button type="button" data-shape="0;P;c;1;h;0;d;1;z;3;f;0;0b;0;1b;0"><canvas aria-hidden="true"></canvas>Dot<small>Covers the least of a far head</small></button></li>
+      <li><button type="button" data-shape="0;P;c;1;h;0;d;1;0l;3;0o;4;0a;1;0f;0;1b;0"><canvas aria-hidden="true"></canvas>Framed dot<small>The head fits in the gap</small></button></li>
+      <li><button type="button" data-shape="0;P;c;1;h;0;f;0;0t;4;0l;1;0o;2;0a;1;0f;0;1b;0"><canvas aria-hidden="true"></canvas>Small circle<small>Four 1 px lines, 4 px thick</small></button></li>
+      <li><button type="button" data-shape="0;P;c;1;h;0;f;0;0t;6;0l;1;0o;2;0a;1;0f;0;1b;0"><canvas aria-hidden="true"></canvas>Hollow square<small>The same trick, 6 px thick</small></button></li>
+      <li><button type="button" data-shape="0;P;c;1;h;0;d;1;z;4;0l;4;0o;0;0a;1;0f;0;1b;0"><canvas aria-hidden="true"></canvas>Plus and dot<small>Bold centre, short arms</small></button></li>
+      <li><button type="button" data-shape="0;P;c;5;h;0;d;1;z;6;f;0;0b;0;1b;0"><canvas aria-hidden="true"></canvas>Square dot<small>6 px, the largest dot there is</small></button></li>
+      <li><button type="button" data-shape="0;P;c;1;h;0;0l;0;0v;4;0g;1;0o;2;0a;1;0f;0;1b;0"><canvas aria-hidden="true"></canvas>Two bars<small>Unlinked lengths, sides at 0</small></button></li>
+      <li><button type="button" data-shape="0;P;c;6;o;1;0l;4;0o;2;0a;1;0f;0;1b;0"><canvas aria-hidden="true"></canvas>Outlined pink cross<small>Reads well on every map</small></button></li>
+      <li><button type="button" data-shape="0;P;c;1;o;1;d;1;f;0;0b;0;1b;0"><canvas aria-hidden="true"></canvas>Outlined green dot<small>2 px with a solid black edge</small></button></li>
+      <li><button type="button" data-shape="0"><canvas aria-hidden="true"></canvas>VALORANT default<small>What you get with no code</small></button></li>
+    </ul>
+  </div>
+</section>
 
-    <div class="policy-body">
-      <figure class="shot shot-accent">
-        <div class="frame"><img src="media/shot-crosshair.webp" data-fallback="media/shot-crosshair.jpg hide" width="1600" height="900" loading="lazy" decoding="async"
-          alt="ValTrainer's Crosshair Finder result: a green circle crosshair beat a dynamic cross and the player's own crosshair, shown on six map colours, with its VALORANT crosshair code."></div>
-        <figcaption>The Crosshair Finder result: the winner, how it looks on each map, and its VALORANT code.</figcaption>
-      </figure>
+<section class="block paper" aria-labelledby="colours-t">
+  <div class="wrap">
+    <h2 id="colours-t">All eight colours, measured on 11 maps</h2>
+    <div class="prose">
+      <p>We scored every preset against the floors, walls, trims, crates and skies of the 11 maps in ValTrainer, each in normal light, in shade and in sun. That's 198 backgrounds. Three things surprised us.</p>
+      <p><b>White is the worst pick without an outline.</b> It drops below the visible line on 10 of 11 maps, and on Icebox's snow it scores a flat zero.</p>
+      <p><b>Cyan only has one enemy, and it's the sky.</b> Walls and floors are fine. Look up at a heaven spot on most maps and it thins out.</p>
+      <p><b>Pink is the steadiest, green is the brightest.</b> Green has the best average. Pink's weakest spot is still stronger than any other colour's. If your enemy highlight is purple, take green, because pink and purple are too close.</p>
+    </div>
+    <div class="scroll">
+      <table>
+        <caption>Contrast score from 0 to 100. Under 20, a thin line is hard to find.</caption>
+        <thead><tr><th scope="col">Colour</th><th scope="col" class="n">Average</th><th scope="col" class="n">Weakest spot</th><th scope="col">Where that is</th><th scope="col" class="n">Maps where it disappears</th><th scope="col" class="n">Weakest with a solid outline</th><th scope="col">Avoid with enemy colour</th></tr></thead>
+        <tbody>
+<tr><th scope="row"><span style="display:inline-block;width:.9em;height:.9em;margin-right:.5em;vertical-align:-.08em;background:rgb(255,0,255);outline:1px solid #17212b"></span>Pink</th><td class="n">52</td><td class="n">44</td><td>Icebox, raised floor in sun</td><td class="n">0</td><td class="n">48</td><td>purple</td></tr>
+          <tr><th scope="row"><span style="display:inline-block;width:.9em;height:.9em;margin-right:.5em;vertical-align:-.08em;background:rgb(0,255,0);outline:1px solid #17212b"></span>Green</th><td class="n">57</td><td class="n">35</td><td>Icebox, trim in sun</td><td class="n">0</td><td class="n">51</td><td>none</td></tr>
+          <tr><th scope="row"><span style="display:inline-block;width:.9em;height:.9em;margin-right:.5em;vertical-align:-.08em;background:rgb(127,255,0);outline:1px solid #17212b"></span>Yellow Green</th><td class="n">54</td><td class="n">28</td><td>Icebox, trim in sun</td><td class="n">0</td><td class="n">48</td><td>none</td></tr>
+          <tr><th scope="row"><span style="display:inline-block;width:.9em;height:.9em;margin-right:.5em;vertical-align:-.08em;background:rgb(223,255,0);outline:1px solid #17212b"></span>Green Yellow</th><td class="n">52</td><td class="n g0">18</td><td>Icebox, trim in sun</td><td class="n">1</td><td class="n">45</td><td>yellow</td></tr>
+          <tr><th scope="row"><span style="display:inline-block;width:.9em;height:.9em;margin-right:.5em;vertical-align:-.08em;background:rgb(255,255,0);outline:1px solid #17212b"></span>Yellow</th><td class="n">53</td><td class="n g0">16</td><td>Icebox, trim in sun</td><td class="n">1</td><td class="n">45</td><td>yellow</td></tr>
+          <tr><th scope="row"><span style="display:inline-block;width:.9em;height:.9em;margin-right:.5em;vertical-align:-.08em;background:rgb(255,0,0);outline:1px solid #17212b"></span>Red</th><td class="n">43</td><td class="n">21</td><td>Sunset, trim in sun</td><td class="n">0</td><td class="n">33</td><td>red</td></tr>
+          <tr><th scope="row"><span style="display:inline-block;width:.9em;height:.9em;margin-right:.5em;vertical-align:-.08em;background:rgb(0,255,255);outline:1px solid #17212b"></span>Cyan</th><td class="n">42</td><td class="n g0">12</td><td>Breeze, sky in sun</td><td class="n">8</td><td class="n">40</td><td>none</td></tr>
+          <tr><th scope="row"><span style="display:inline-block;width:.9em;height:.9em;margin-right:.5em;vertical-align:-.08em;background:rgb(255,255,255);outline:1px solid #17212b"></span>White</th><td class="n">42</td><td class="n g0">0</td><td>Icebox, floor in sun</td><td class="n">10</td><td class="n">42</td><td>none</td></tr>        </tbody>
+      </table>
+    </div>
+    <p class="note" style="margin-top:1rem;max-width:43rem">Look at the outline column. Setting outline opacity to 1 lifts every colour out of trouble, white included. VALORANT's default outline is only half as strong. The price is a crosshair that's 2 px wider and covers a little more of a far head.</p>
+  </div>
+</section>
 
-      <section class="panel" aria-labelledby="codes">
-        <h2 id="codes">What a VALORANT crosshair code is</h2>
-        <p>A crosshair code is a short line of text that stores every crosshair setting: colour, outline, centre dot,
-          inner and outer lines, and the movement and firing error options. Codes can also hold separate crosshairs
-          for aiming down sights and for the sniper scope. Because the whole crosshair fits in one line, you can paste
-          a friend's or a pro's crosshair instead of copying a dozen sliders by hand.</p>
-      </section>
-
-      <section class="panel" aria-labelledby="import">
-        <h2 id="import">How to import a VALORANT crosshair code</h2>
-        <ol class="ticks">
-          <li>Copy the code (it looks like <code>0;P;c;1;h;0;...</code>).</li>
-          <li>In VALORANT, open <b>Settings → Crosshair</b>.</li>
-          <li>Choose <b>Import Profile Code</b>, paste the code and save it as a new profile, so your old crosshair
-            stays one click away.</li>
-          <li>Check it in the Range before a match: at close range, at long range and against a bright wall.</li>
-        </ol>
-        <p>The same screen can copy your current crosshair as a code, which is the easiest way to back it up or share it.</p>
-      </section>
-
-      <section class="panel" aria-labelledby="good">
-        <h2 id="good">What makes a good VALORANT crosshair</h2>
-        <ul class="ticks">
-          <li><b>Contrast first.</b> Your crosshair sits on top of walls, sky and enemies all game. Pick a colour that
-            stands out on the maps you play, and never the colour you use for enemy highlights (red by default), or it
-            disappears exactly when it matters.</li>
-          <li><b>An outline only if you need one.</b> A thin dark outline helps on bright walls, but it also makes the
-            crosshair bigger and busier.</li>
-          <li><b>Small enough to see the head.</b> A large crosshair covers far-away heads. A dot or a small cross
-            leaves more of the target visible for precise taps.</li>
-          <li><b>Error lines are a choice.</b> Movement and firing error make the crosshair grow when you are
-            inaccurate. Some players like that feedback, others turn it off because a growing crosshair can hide small
-            targets. Either works; pick one and keep it.</li>
-          <li><b>Consistency beats novelty.</b> A new crosshair often feels better for a day simply because it is new.
-            Your eyes and hands get used to one shape, so changing it every week costs more than it gives.</li>
-        </ul>
-      </section>
-
-      <section class="panel" aria-labelledby="test">
-        <h2 id="test">How to test a VALORANT crosshair</h2>
-        <p>Testing beats scrolling through code lists. Compare two crosshairs at a time, on the same drill, with the
-          same number of attempts, and on more than one day. In VALORANT you can do this in the Range or a custom game:</p>
-        <ul class="ticks">
-          <li>Look at it on several maps, in bright and dark spots, and on an enemy model.</li>
-          <li>Shoot far heads with single taps. A good crosshair makes it obvious when you are on the head.</li>
-          <li>Play a deathmatch with each and note which one you lost track of, if any.</li>
-          <li>Judge by results, not by feel. If you can't tell them apart, keep the one you already use.</li>
-        </ul>
-      </section>
-
-      <section class="panel" aria-labelledby="vt">
-        <h2 id="vt">Test crosshairs in real drills with ValTrainer</h2>
-        <p><a href="/">ValTrainer</a> is a free aim trainer for VALORANT players. It reads your VALORANT settings files
-          (read-only) and draws your crosshair pixel for pixel, including movement and firing error, with your own
-          sensitivity and keybinds. For crosshairs it adds:</p>
-        <ul class="ticks">
-          <li><b>A crosshair switcher.</b> Scroll through every crosshair profile VALORANT saved on your PC, plus up to
-            20 codes you paste into ValTrainer. Use ◀ ▶ or the mouse wheel on the menu, the pause menu and Settings, or
-            press <kbd>,</kbd> and <kbd>.</kbd> in a drill. Saved codes can be renamed, copied, reordered or deleted.</li>
-          <li><b>The Crosshair Finder</b> (about 6 minutes). Part 1 ranks colours and outlines by contrast against the
-            maps and your enemy highlight colour, then times how fast you spot each one. Part 2 runs a bracket of
-            shapes (dot, small cross, plus, circle, hollow square and more) in short rounds of flicks, far heads and a
-            kill. Your aim decides, and the winner then faces your current crosshair.</li>
-          <li><b>Primary, ADS or sniper.</b> Test the tab you care about. The result is a complete VALORANT crosshair
-            code that changes only that tab; paste it in VALORANT with Import Profile Code.</li>
-          <li><b>A visibility warning</b> in Settings → Crosshair and on the Lock-In screen when your crosshair is close
-            to your enemy highlight colour or fades into common map colours.</li>
-          <li><b>Copy any time:</b> a COPY CROSSHAIR CODE button under the crosshair preview on the menu.</li>
-        </ul>
-        <p>ValTrainer never changes VALORANT: you apply a new crosshair yourself. If your profiles live only in Riot's
-          cloud and were never saved on this PC, the switcher shows just your current crosshair. Once your crosshair is
-          sorted, the <a href="valorant-sensitivity-finder.html">Sens Finder</a> does the same blind, score-based test
-          for your sensitivity.</p>
-      </section>
-
-      <section class="panel faq" aria-labelledby="lp-faq">
-        <h2 id="lp-faq">Questions</h2>
-        <details>
-          <summary>How do I import a crosshair code in VALORANT?</summary>
-          <div class="answer"><p>Open Settings → Crosshair in VALORANT, choose Import Profile Code, paste the code and save it as a profile. The code changes only the crosshair, nothing else.</p></div>
-        </details>
-        <details>
-          <summary>What is the best crosshair colour in VALORANT?</summary>
-          <div class="answer"><p>There is no single best colour. Bright green, cyan and yellow are common picks; choose one that stands out on the maps you play and is not your enemy highlight colour.</p></div>
-        </details>
-        <details>
-          <summary>Can I test a crosshair code without changing my VALORANT settings?</summary>
-          <div class="answer"><p>Yes. Paste the code into ValTrainer (Settings → Crosshair) and switch to it in any drill. ValTrainer only reads VALORANT's settings files and never changes them.</p></div>
-        </details>
-        <details>
-          <summary>Does a crosshair really matter?</summary>
-          <div class="answer"><p>A crosshair will not fix your aim, but one you can see clearly on every map makes small targets and crosshair placement easier. Once it is clear, stop changing it.</p></div>
-        </details>
-      </section>
-      <section class="panel" aria-labelledby="more">
-        <h2 id="more">More guides for VALORANT players</h2>
-        <ul class="ticks">
-          <li><a href="valorant-spray-control.html">VALORANT spray control: Vandal and Phantom recoil practice</a></li>
-          <li><a href="valorant-warm-up.html">A VALORANT warm up routine before ranked</a></li>
-          <li><a href="valorant-sensitivity-finder.html">Find your VALORANT sensitivity with a blind A/B test</a></li>
-          <li><a href="aim-lab-alternative.html">A free Aim Lab and KovaaK's alternative built for VALORANT</a></li>
-          <li><a href="/">ValTrainer home: every drill, the aim coach and the FAQ</a></li>
-        </ul>
-      </section>
-      <section class="panel lp-cta" aria-label="Download">
-        <h2>Get ValTrainer</h2>
-        <p>Free, open source, no account. Windows 10 and 11.</p>
-        <p><a class="btn btn-primary" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download for Windows</a>
-          <a class="btn btn-ghost" href="/#install">Install help</a></p>
-        <p class="small">Or in a terminal: <code>winget install Valtrainer.ValTrainer</code> · Also on
-          <a href="https://idoraz1.itch.io/valtrainer">itch.io</a> · Questions? <a href="https://discord.gg/Y6UKUX89C8">Discord</a></p>
-      </section>
+<section class="block" aria-labelledby="how-t">
+  <div class="wrap split">
+    <div>
+      <h2 id="how-t">How the score works</h2>
+      <p>A crosshair line is one to three pixels thick. At that size your eye separates light from dark far better than one hue from another, so lightness counts in full and colour counts at 40%. Both are measured in CIELAB, a colour space built around what people can tell apart.</p>
+      <p>An outline adds half of its own black-on-background contrast, scaled by its opacity. A crosshair within 45 CIELAB units of your enemy highlight gets a warning, because it blends in at the one moment you need it.</p>
+      <p>The map colours are the ones we painted on ValTrainer's own maps to match each map's look. They aren't samples from the game, so read the score as a ranking and not as a lab value. It's the same code the app uses, and you can <a href="https://github.com/idoraz1/ValTrainer/blob/main/ValTrainerGodot/src/Modes/CrosshairFinderCore.cs">read it on GitHub</a>.</p>
+    </div>
+    <div>
+      <h2>What the letters in a code mean</h2>
+      <p>A code is a list of settings that differ from VALORANT's default, each written as a letter and a value. <code>0;P;c;5;h;0</code> reads: version 0, primary crosshair, colour 5 (cyan), outline off.</p>
+      <div class="scroll"><table>
+        <tbody>
+<tr><th scope="row"><code>c</code></th><td>Colour, 0 to 7: white, green, yellow green, green yellow, yellow, cyan, pink, red. 8 means your own colour, which follows as <code>u</code>, a hex value with opacity at the end.</td></tr>
+        <tr><th scope="row"><code>h</code></th><td>Outline. On by default, so most codes switch it off with <code>h;0</code>.</td></tr>
+        <tr><th scope="row"><code>t, o</code></th><td>Outline thickness (1 to 6) and opacity (0 to 1). The default opacity is only 0.5.</td></tr>
+        <tr><th scope="row"><code>d, z, a</code></th><td>Centre dot on or off, its size (1 to 6 px) and opacity.</td></tr>
+        <tr><th scope="row"><code>0b, 1b</code></th><td>Inner lines and outer lines on or off. A code that ends in <code>1b;0</code> has no outer lines.</td></tr>
+        <tr><th scope="row"><code>0t, 0l, 0o, 0a</code></th><td>Inner lines: thickness, length, gap from the centre, opacity. The same letters with a 1 in front set the outer lines.</td></tr>
+        <tr><th scope="row"><code>0v, 0g</code></th><td>Vertical length, used only when <code>0g;1</code> unlinks it from the horizontal one.</td></tr>
+        <tr><th scope="row"><code>0m, 0f</code></th><td>Movement error and firing error: the lines spread while you move or shoot. <code>0f;0</code> keeps the inner lines still.</td></tr>
+        <tr><th scope="row"><code>f, m</code></th><td>Fade the lines while spraying, and whether the gap overrides the gun's own spread.</td></tr>
+        <tr><th scope="row"><code>P, A, S</code></th><td>Which crosshair the settings after it belong to: primary, aiming down sights, sniper scope. A and S only count when the code also says <code>s;1</code> before the P.</td></tr>
+        </tbody>
+      </table></div>
     </div>
   </div>
 </section>
 
+<section class="block" aria-labelledby="next-t" style="padding-top:0">
+  <div class="wrap"><div class="prose">
+    <h2 id="next-t">Seeing it is half of it</h2>
+    <p>The other half is which shape you shoot best with, and a bar chart can't tell you that. The Crosshair Finder in the ValTrainer app runs a bracket: about six minutes of flicks and far heads with different shapes, your aim decides each round, and the winner plays against your current crosshair. You get its code at the end, for the primary, ADS or sniper tab.</p>
+    <p>Whatever wins, keep it for a few weeks. A new crosshair often feels better for a day just because it's new.</p>
+  </div></div>
+</section>
+<section class="get" aria-label="Download ValTrainer">
+  <div class="wrap">
+    <p>The app shows your own crosshair, pixel for pixel, in every drill, with your sens and keybinds. Free, open source, no account.</p>
+    <a class="btn btn-get" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download for Windows <small><span data-version-label>v1.29.0</span>, <span data-size="setup">169 MB</span></small></a>
+  </div>
+</section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="foot">
       <div>
-        <a class="brand" href="/" aria-label="ValTrainer home"><img src="favicon-32.png" alt="" width="32" height="32" loading="lazy"><span><b>VAL</b>TRAINER</span></a>
-        <p style="margin-top:1rem">A free, open-source aim, movement and utility trainer for VALORANT players.</p>
+        <a class="brand" href="/"><img src="/favicon-32.png" alt="" width="32" height="32" loading="lazy"><span><b>Val</b>Trainer</span></a>
+        <p style="margin-top:1rem">A free, open-source aim, movement and utility trainer for VALORANT players on Windows.</p>
       </div>
-      <nav aria-labelledby="f-get">
-        <h2 id="f-get">GET IT</h2>
-        <ul>
-          <li><a data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download (Setup.exe)</a></li>
-          <li><a data-dl="portable" href="https://github.com/idoraz1/ValTrainer/releases/latest">Portable.zip</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/releases">All releases</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CHANGELOG.md">Changelog</a></li>
-        </ul>
-      </nav>
-      <nav aria-labelledby="f-help">
-        <h2 id="f-help">HELP</h2>
-        <ul>
-          <li><a href="/#install">Install guide</a></li>
-          <li><a href="/#faq">FAQ</a></li>
-          <li><a href="code-signing-policy.html#privacy">Privacy</a></li>
-          <li><a href="valorant-sensitivity-finder.html">VALORANT sensitivity finder</a></li>
-          <li><a href="aim-lab-alternative.html">Aim Lab / KovaaK's alternative</a></li>
-          <li><a href="valorant-crosshair.html">VALORANT crosshair codes</a></li>
-          <li><a href="valorant-spray-control.html">VALORANT spray control</a></li>
-          <li><a href="valorant-warm-up.html">VALORANT warm-up routine</a></li>
-          <li><a href="code-signing-policy.html">Code signing policy</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/issues/new/choose">Report a bug or suggest a drill</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/SECURITY.md">Security policy</a></li>
-        </ul>
-      </nav>
-      <nav aria-labelledby="f-src">
-        <h2 id="f-src">OPEN SOURCE</h2>
-        <ul>
-          <li><a href="https://github.com/idoraz1/ValTrainer">GitHub repository</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CONTRIBUTING.md">Contributing</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/LICENSE">License (GPL-3.0-or-later)</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/ValTrainerGodot/CREDITS.md">Credits</a></li>
-        </ul>
-      </nav>
+      <nav aria-labelledby="f-tools"><h2 id="f-tools">Free tools</h2><ul>
+        <li><a href="/valorant-crosshair.html">VALORANT crosshair tester</a></li>
+        <li><a href="/valorant-spray-control.html">VALORANT spray patterns</a></li>
+        <li><a href="/valorant-sensitivity-finder.html">VALORANT sens converter</a></li>
+        <li><a href="/valorant-warm-up.html">VALORANT warm-up timer</a></li>
+      </ul></nav>
+      <nav aria-labelledby="f-get"><h2 id="f-get">Get it</h2><ul>
+        <li><a data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Installer</a></li>
+        <li><a data-dl="portable" href="https://github.com/idoraz1/ValTrainer/releases/latest">Portable zip</a></li>
+        <li><a href="https://idoraz1.itch.io/valtrainer">itch.io</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CHANGELOG.md">Changelog</a></li>
+        <li><a href="/#install">Install help</a></li>
+      </ul></nav>
+      <nav aria-labelledby="f-proj"><h2 id="f-proj">Project</h2><ul>
+        <li><a href="/about.html">About and how we measure</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer">Source code</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer/issues/new/choose">Report a bug</a></li>
+        <li><a href="/code-signing-policy.html#privacy">Privacy</a></li>
+        <li><a href="/code-signing-policy.html">Code signing policy</a></li>
+        <li><a href="https://ko-fi.com/idoraz1">Support on Ko-fi</a></li>
+        <li><a href="https://buymeacoffee.com/idoraz1">Buy Me a Coffee</a></li>
+      </ul></nav>
     </div>
     <div class="legal">
-      <p>Copyright © 2026 ValTrainer contributors. ValTrainer is free software under the GNU General Public License,
-        version 3 or (at your option) any later version. It is distributed in the hope that it will be useful, but without any warranty.</p>
-      <p>ValTrainer uses no Riot art, audio or models. ValTrainer is fan-made and is not endorsed by or affiliated with
-        Riot Games. VALORANT and its agent and map names are trademarks of Riot Games, Inc.</p>
+      <p>Copyright © 2026 ValTrainer contributors. Free software under the GNU General Public License, version 3 or (at your option) any later version, without any warranty.</p>
+      <p>ValTrainer is fan-made and is not endorsed by or affiliated with Riot Games. It uses no Riot art, audio or models. VALORANT and its agent and map names are trademarks of Riot Games, Inc.</p>
     </div>
   </div>
 </footer>

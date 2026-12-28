@@ -3,317 +3,275 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VALORANT Sensitivity Finder: Free Blind A/B Sens Test</title>
-<meta name="description" content="Find the VALORANT sens you aim best with: a free blind A/B test with flicks, micro-adjustments and tracking. Get your sens, eDPI and cm/360.">
+<title>VALORANT Sens Converter, eDPI, cm/360 and Blind Sens Test</title>
+<meta name="description" content="Convert your sens from CS2, Apex, Overwatch 2 or Marvel Rivals to VALORANT, see it on your mouse pad to scale, then test two sens blind.">
 <link rel="canonical" href="https://valtrainer.dev/valorant-sensitivity-finder.html">
 <meta name="theme-color" content="#0f1923">
-<meta name="color-scheme" content="dark">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="ValTrainer">
-<meta property="og:title" content="VALORANT Sensitivity Finder: a Blind A/B Sens Test (Free) · ValTrainer">
-<meta property="og:description" content="Find the VALORANT sens you aim best with: a free blind A/B test with flicks, micro-adjustments and tracking. Get your sens, eDPI and cm/360.">
+<meta property="og:title" content="VALORANT Sens Converter, eDPI, cm/360 and Blind Sens Test">
+<meta property="og:description" content="Convert your sens from CS2, Apex, Overwatch 2 or Marvel Rivals to VALORANT, see it on your mouse pad to scale, then test two sens blind.">
 <meta property="og:url" content="https://valtrainer.dev/valorant-sensitivity-finder.html">
 <meta property="og:image" content="https://valtrainer.dev/media/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css">
-<script>document.documentElement.className += " js";</script>
-<script src="js/main.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/site.css">
+<script src="/js/xhair.js" defer></script>
+<script src="/js/range.js" defer></script>
+<script src="/js/sens-lab.js" defer></script>
+<script src="/js/main.js" defer></script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "https://valtrainer.dev/valorant-sensitivity-finder.html#page",
-      "url": "https://valtrainer.dev/valorant-sensitivity-finder.html",
-      "name": "VALORANT Sensitivity Finder: a Blind A/B Sens Test (Free) · ValTrainer",
-      "description": "Find the VALORANT sensitivity you actually aim best with. A free blind A/B test with flicks, micro-adjustments and tracking that gives you a sens, eDPI and cm/360. Windows.",
-      "isPartOf": {
-        "@id": "https://valtrainer.dev/#website"
-      },
-      "about": {
-        "@id": "https://valtrainer.dev/#app"
-      },
-      "dateModified": "2026-11-19"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "ValTrainer",
-          "item": "https://valtrainer.dev/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Find your VALORANT sensitivity with a blind A/B test",
-          "item": "https://valtrainer.dev/valorant-sensitivity-finder.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is a good VALORANT sensitivity?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "There is no single right number. Many VALORANT players use somewhere around 25–60 cm per 360°. The best one for you is the one you aim best with, which is what the Sens Finder measures."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the Sens Finder change my VALORANT settings?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. ValTrainer only reads VALORANT's settings files. It shows you the new value and you type it into VALORANT yourself."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does it take?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "About 16 minutes for the full test, or about 8 for the short test (press Q on the start screen)."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are eDPI and cm/360?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "eDPI is your mouse DPI times your in-game sensitivity. cm/360 is how far you move the mouse to turn around once. Both let you compare sensitivities across DPI settings and games."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is it free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. ValTrainer is free and open source (GPL-3.0), with no account and no ads in the app."
-          }
-        }
-      ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://valtrainer.dev/valorant-sensitivity-finder.html#page",
+   "url": "https://valtrainer.dev/valorant-sensitivity-finder.html",
+   "name": "VALORANT Sens Converter, eDPI, cm/360 and Blind Sens Test",
+   "description": "Convert your sens from CS2, Apex, Overwatch 2 or Marvel Rivals to VALORANT, see it on your mouse pad to scale, then test two sens blind.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://valtrainer.dev/#website"
+   },
+   "author": {
+    "@id": "https://valtrainer.dev/#author"
+   },
+   "datePublished": "2026-11-12",
+   "dateModified": "2026-12-28",
+   "mainEntity": {
+    "@type": "WebApplication",
+    "name": "VALORANT sens converter and blind sens test",
+    "url": "https://valtrainer.dev/valorant-sensitivity-finder.html",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "isAccessibleForFree": true,
+    "offers": {
+     "@type": "Offer",
+     "price": "0",
+     "priceCurrency": "USD"
     }
-  ]
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://valtrainer.dev/#author",
+   "name": "idoraz1",
+   "url": "https://github.com/idoraz1"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "ValTrainer",
+     "item": "https://valtrainer.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "VALORANT sens converter",
+     "item": "https://valtrainer.dev/valorant-sensitivity-finder.html"
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="ValTrainer home">
-      <img src="favicon-32.png" alt="" width="32" height="32">
-      <span><b>VAL</b>TRAINER</span>
-    </a>
+    <a class="brand" href="/" aria-label="ValTrainer home"><img src="/favicon-32.png" alt="" width="32" height="32"><span><b>Val</b>Trainer</span></a>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="/#features">Features</a></li>
-        <li><a href="/#drills">Drills</a></li>
-        <li class="nav-guides">
-          <details>
-            <summary>Guides</summary>
-            <ul class="nav-menu">
-              <li><a href="/valorant-sensitivity-finder.html" aria-current="page">Sens Finder</a></li>
-              <li><a href="/valorant-crosshair.html">Crosshair codes</a></li>
-              <li><a href="/valorant-spray-control.html">Spray control</a></li>
-              <li><a href="/valorant-warm-up.html">Warm-up</a></li>
-              <li><a href="/aim-lab-alternative.html">Aim Lab alternative</a></li>
-              <li class="nav-menu-all"><a href="/#guides">All guides and gear</a></li>
-            </ul>
-          </details>
-        </li>
-        <li><a href="/#gear">Gear</a></li>
-        <li><a href="/#faq">FAQ</a></li>
-        <li class="nav-wide"><a href="/#changelog">Changelog</a></li>
+        <li><a href="/valorant-crosshair.html">Crosshair</a></li>
+        <li><a href="/valorant-spray-control.html">Spray</a></li>
+        <li><a href="/valorant-sensitivity-finder.html" aria-current="page">Sensitivity</a></li>
+        <li><a href="/valorant-warm-up.html">Warm-up</a></li>
+        <li><a href="/aim-lab-alternative.html">Compare</a></li>
+        <li><a href="/about.html">About</a></li>
         <li><a href="https://discord.gg/Y6UKUX89C8">Discord</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer">GitHub</a></li>
       </ul>
     </nav>
-    <a class="gh-link" href="https://github.com/idoraz1/ValTrainer" aria-label="ValTrainer on GitHub">
-      <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-    </a>
-    <a class="btn btn-primary btn-sm" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download</a>
+    <a class="btn btn-get btn-sm" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download</a>
   </div>
 </header>
 
 <main id="main">
+<div class="wrap">
+  <header class="page-head">
+    <h1>VALORANT sens converter</h1>
+    <p>Bring your sens over from another game, see what it means on your mouse pad, and find out with a blind test if a different one would suit you better.</p>
+  </header>
+</div>
 
-<section class="section policy lp" aria-labelledby="lp-title">
+<section class="block paper" id="conv" aria-label="Converter" style="padding-top:2.2rem">
   <div class="wrap">
-    <header class="sec-head">
-      <p class="kicker"><a href="/">ValTrainer</a> · Sens Finder</p>
-      <h1 id="lp-title">Find your VALORANT sensitivity with a blind A/B test</h1>
-      <p>Most sens advice is "copy a pro" or "pick what feels good". ValTrainer's Sens Finder measures instead: you play short rounds at two hidden sensitivities, it scores how well you aim at each, and it narrows down to the one you actually perform best with. Free, in ValTrainer for Windows.</p>
-    </header>
+    <div class="conv">
+      <label class="field">From <select id="from"></select></label>
+      <label class="field">Sens there <input type="text" id="sens" inputmode="decimal" autocomplete="off" value="1"></label>
+      <label class="field">Mouse DPI <input type="text" id="dpi" inputmode="numeric" autocomplete="off" value="800"></label>
+      <label class="field">To <select id="to"></select></label>
+    </div>
+    <div class="big-row" aria-live="polite">
+      <div><span id="result-name">VALORANT sens</span><output class="out" id="result" style="color:var(--red-ink)">0.314</output></div>
+      <div><span>For a full turn (cm/360)</span><output class="out" id="cm360">52 cm</output><span id="in360">20.5 in</span></div>
+      <div><span>eDPI in VALORANT</span><output class="out" id="edpi">251</output></div>
+      <label class="field" style="align-self:end;max-width:12rem">New DPI (optional) <input type="text" id="dpi2" inputmode="numeric" autocomplete="off" value="800"></label>
+    </div>
+    <p id="words" style="margin:1.4rem 0 0;max-width:43rem"></p>
+  </div>
+</section>
 
-    <div class="policy-body">
-      <figure class="shot shot-accent">
-        <div class="frame"><img src="media/shot-sensfinder.webp" data-fallback="media/shot-sensfinder.jpg hide" width="1600" height="900" loading="lazy" decoding="async"
-          alt="The Sens Finder result: set VALORANT sensitivity to a new value, with eDPI and cm/360."></div>
-        <figcaption>The result screen: the sensitivity to set in VALORANT, with eDPI and cm/360.</figcaption>
-      </figure>
+<section class="block" aria-labelledby="pad-t">
+  <div class="wrap split">
+    <div>
+      <h2 id="pad-t">What that looks like on your pad</h2>
+      <p>The lines are the real distance your mouse travels, drawn to the same scale as the pad.</p>
+      <label class="field" style="max-width:18rem">Your mouse pad
+        <select id="pad"><option value="32">Small, 32 cm wide</option><option value="45" selected>Large, 45 cm wide</option><option value="49">XL, 49 cm wide</option><option value="90">Desk mat, 90 cm wide</option></select></label>
+      <p id="pad-say" style="margin-top:1.2rem"></p>
+    </div>
+    <svg id="pad-svg" class="pad" style="margin:0" role="img" aria-label="Mouse travel for a 180 degree turn, a 90 degree corner, the edge of the screen and a 10 degree flick" viewBox="0 0 45 40"></svg>
+  </div>
+</section>
 
-      <section class="panel" aria-labelledby="how">
-        <h2 id="how">How it works</h2>
-        <ol class="ticks">
-          <li><b>It starts from your sens.</b> ValTrainer reads your current VALORANT sensitivity and DPI, and uses
-            VALORANT's exact math, so 1 cm on your mousepad turns you exactly as far as in the game.</li>
-          <li><b>Two hidden settings, A and B.</b> Each step tests a lower and a higher sens around the current best guess.
-            You don't know which is which, so "feel" can't bias the result.</li>
-          <li><b>Short rounds that test real aim.</b> Each round has head flicks (small, medium and large, 3–45°),
-            micro-adjustments (tiny heads 0.6–3° off your crosshair) and 10 seconds of tracking a strafing target. The
-            rounds run in an A-B-B-A order, so warming up or getting tired doesn't favour either side.</li>
-          <li><b>It scores, then narrows.</b> Flick speed for the distance, how cleanly you settle on small targets and
-            time on target are combined into one score. If one side clearly wins, the next step moves toward it with a
-            smaller gap (±40%, then 25%, 15%, 9% and 5%). A close result counts as a tie.</li>
-          <li><b>A final check.</b> The winner is tested blind against your current sens. You only get a change if it
-            holds up; otherwise you get a value between the two.</li>
-        </ol>
-      </section>
-
-      <section class="panel" aria-labelledby="get">
-        <h2 id="get">What you get</h2>
-        <ul class="ticks">
-          <li><b>A VALORANT sensitivity</b> to type into the game, with the value it replaces.</li>
-          <li><b>eDPI and cm/360</b>, so you can compare with any other game or player.</li>
-          <li><b>Per-skill notes</b> when they differ, for example "micro-adjustments cleaner at the lower sens, flicks
-            faster at the higher one".</li>
-          <li>An option to use the new sens in ValTrainer right away. It never changes VALORANT: you set it yourself.</li>
-        </ul>
-      </section>
-
-      <section class="panel" aria-labelledby="time">
-        <h2 id="time">Full test or short test</h2>
-        <p>The <strong>full test</strong> takes about 16 minutes: 5 steps of 4 rounds, then the final check. The
-          <strong>short test</strong> (press Q on its start screen) takes about 8: 3 steps with lighter rounds. Same
-          blind rounds, slightly wider margin. You can skip the micro-adjustment part with M.</p>
-        <p>Tips: warm up for a few minutes first, use your usual mousepad, chair and DPI, and don't try to guess which
-          setting is which. Just aim as well as you can.</p>
-      </section>
-
-      <section class="panel gear" aria-labelledby="gear">
-        <h2 id="gear">Gear that fits your new sens</h2>
-        <p>Once you know your sens and cm/360, check that your gear suits it. A lower sens means bigger arm movements,
-          so a light mouse and a pad wide enough for your cm/360 make it easier to hold.</p>
-        <div class="gear-list">
-          <a class="gear-item" href="https://lamzu.com/products/lamzu-maya-x-v2?bg_ref=zzkrp561Sw" rel="sponsored noopener" target="_blank">
-            <span class="gear-kind">Mouse</span>
-            <strong>LAMZU Maya X V2</strong>
-            <span class="gear-why">The current version of the Maya X, the LAMZU mouse VALORANT pros use most. Light, with a low
-              shape that suits palm, claw and fingertip grips.</span>
-            <span class="gear-go">See it on lamzu.com &rarr;</span>
-          </a>
+<section class="block" aria-labelledby="ab-t" style="padding-top:0">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2 id="ab-t">Is another sens better? Test it blind</h2>
+        <p>You play four rounds of ten heads. Two rounds run on your sens and two on another one, and the page doesn't say which. At the end it tells you which was faster, and how likely it is that the gap was just luck.</p>
+        <p class="note">Rounds go A-B-B-A or B-A-A-B, so warming up doesn't favour either side. Both sens get the same targets.</p>
+      </div>
+      <div>
+        <div class="lab-bar" style="margin:0">
+          <label class="field"><span>Test <b id="ab-sens" style="color:var(--text)">0.314</b> against</span>
+            <select id="ab-step"><option value="0.8">20% slower</option><option value="0.88">12% slower</option><option value="1.12">12% faster</option><option value="1.2" selected>20% faster</option></select></label>
+          <button class="btn btn-play" id="ab-go" type="button" style="align-self:end">Start round 1</button>
         </div>
-        <p class="note">Affiliate link: if you buy through it, ValTrainer earns a small commission at no extra cost to
-          you, which helps keep ValTrainer free. There are no ads in the app.</p>
-      </section>
+        <p id="ab-say" role="status" style="margin-top:1rem">Takes about two minutes. Warm up first, or round 1 only measures how cold your hands are.</p>
+        <div class="paper" id="ab-out" hidden><div class="ab" style="margin:0"><div id="ab-A"></div><div id="ab-B"></div></div></div>
+      </div>
+    </div>
+    <div class="range" id="ab-range" hidden style="aspect-ratio:16/9;margin-top:1.5rem"><canvas id="range" aria-label="Test range"></canvas></div>
+  </div>
+</section>
 
-      <section class="panel" aria-labelledby="why">
-        <h2 id="why">Why a blind test beats copying a pro</h2>
-        <p>Pros use a wide range of sensitivities, and what works for their arm, desk and play style may not work for
-          yours. People are also bad at judging small sens differences by feel: a new sens often feels better for a day
-          simply because it's different. Testing blind, with a score, removes both problems. The method is a
-          performance-scored version of the classic "PSA" sensitivity method: start wide, then halve the gap.</p>
-        <p>The Sens Finder is one part of <a href="/">ValTrainer</a>, a free aim trainer for VALORANT players that
-          imports your sensitivity, crosshair and keybinds and has an aim coach and 30+ drills. There is also a
-          <a href="valorant-crosshair.html">Crosshair Finder</a> that gives you a VALORANT crosshair code.</p>
-      </section>
+<section class="block paper" aria-labelledby="tab-t">
+  <div class="wrap split">
+    <div>
+      <h2 id="tab-t">Common VALORANT sens in other games</h2>
+      <p>Same mouse, same DPI, same turn for the same hand movement.</p>
+      <p>To do it by hand: multiply a CS2 or Apex sens by 0.314 to get your VALORANT sens, or divide a VALORANT sens by 0.314 to go back. For Marvel Rivals it's exactly one to four.</p>
+      <p class="note">These match how far you turn, from the hip. Every game has its own field of view and zoom levels, so scoped sens never carries over perfectly. Rainbow Six assumes the default multiplier of 0.02.</p>
+    </div>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col">VALORANT</th><th scope="col" class="n">CS2, Apex</th><th scope="col" class="n">Overwatch 2, CoD</th><th scope="col" class="n">Marvel Rivals</th><th scope="col" class="n">Fortnite</th><th scope="col" class="n">cm/360 at 800 DPI</th><th scope="col" class="n">at 1600 DPI</th></tr></thead>
+      <tbody>
+<tr><th scope="row">0.15</th><td class="n">0.48</td><td class="n">1.59</td><td class="n">0.6</td><td class="n">1.9</td><td class="n">108.9</td><td class="n">54.4</td></tr>
+        <tr><th scope="row">0.2</th><td class="n">0.64</td><td class="n">2.12</td><td class="n">0.8</td><td class="n">2.5</td><td class="n">81.6</td><td class="n">40.8</td></tr>
+        <tr><th scope="row">0.25</th><td class="n">0.8</td><td class="n">2.65</td><td class="n">1</td><td class="n">3.2</td><td class="n">65.3</td><td class="n">32.7</td></tr>
+        <tr><th scope="row">0.3</th><td class="n">0.95</td><td class="n">3.18</td><td class="n">1.2</td><td class="n">3.8</td><td class="n">54.4</td><td class="n">27.2</td></tr>
+        <tr><th scope="row">0.35</th><td class="n">1.11</td><td class="n">3.71</td><td class="n">1.4</td><td class="n">4.4</td><td class="n">46.7</td><td class="n">23.3</td></tr>
+        <tr><th scope="row">0.4</th><td class="n">1.27</td><td class="n">4.24</td><td class="n">1.6</td><td class="n">5</td><td class="n">40.8</td><td class="n">20.4</td></tr>
+        <tr><th scope="row">0.5</th><td class="n">1.59</td><td class="n">5.3</td><td class="n">2</td><td class="n">6.3</td><td class="n">32.7</td><td class="n">16.3</td></tr>
+        <tr><th scope="row">0.6</th><td class="n">1.91</td><td class="n">6.36</td><td class="n">2.4</td><td class="n">7.6</td><td class="n">27.2</td><td class="n">13.6</td></tr>
+        <tr><th scope="row">0.8</th><td class="n">2.55</td><td class="n">8.48</td><td class="n">3.2</td><td class="n">10.1</td><td class="n">20.4</td><td class="n">10.2</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
 
-      <section class="panel faq" aria-labelledby="lp-faq">
-        <h2 id="lp-faq">Questions</h2>
-        <details>
-          <summary>What is a good VALORANT sensitivity?</summary>
-          <div class="answer"><p>There is no single right number. Many VALORANT players use somewhere around 25–60 cm per 360°. The best one for you is the one you aim best with, which is what the Sens Finder measures.</p></div>
-        </details>
-        <details>
-          <summary>Does the Sens Finder change my VALORANT settings?</summary>
-          <div class="answer"><p>No. ValTrainer only reads VALORANT's settings files. It shows you the new value and you type it into VALORANT yourself.</p></div>
-        </details>
-        <details>
-          <summary>How long does it take?</summary>
-          <div class="answer"><p>About 16 minutes for the full test, or about 8 for the short test (press Q on the start screen).</p></div>
-        </details>
-        <details>
-          <summary>What are eDPI and cm/360?</summary>
-          <div class="answer"><p>eDPI is your mouse DPI times your in-game sensitivity. cm/360 is how far you move the mouse to turn around once. Both let you compare sensitivities across DPI settings and games.</p></div>
-        </details>
-        <details>
-          <summary>Is it free?</summary>
-          <div class="answer"><p>Yes. ValTrainer is free and open source (GPL-3.0), with no account and no ads in the app.</p></div>
-        </details>
-      </section>
-      <section class="panel lp-cta" aria-label="Download">
-        <h2>Get ValTrainer</h2>
-        <p>Free, open source, no account. Windows 10 and 11.</p>
-        <p><a class="btn btn-primary" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download for Windows</a>
-          <a class="btn btn-ghost" href="/#install">Install help</a></p>
-        <p class="small">Or in a terminal: <code>winget install Valtrainer.ValTrainer</code> · Also on
-          <a href="https://idoraz1.itch.io/valtrainer">itch.io</a> · Questions? <a href="https://discord.gg/Y6UKUX89C8">Discord</a></p>
-      </section>
+<section class="block" aria-labelledby="card-t">
+  <div class="wrap split">
+    <div>
+      <h2 id="card-t">Check your real DPI with a bank card</h2>
+      <p>Not every mouse runs at exactly the number on the box, and it's easy to be on the wrong DPI step without noticing. Every bank card is 8.56 cm wide, so it makes a decent ruler.</p>
+      <p>Lay a card flat next to your mouse, click the box, slide the mouse from one end of the card to the other, and click again. Only the length matters here, never the card's number, and the page can't see it.</p>
+    </div>
+    <div>
+      <button class="card-pad" id="card" type="button">Click here to start measuring</button>
+      <p id="card-say" role="status" style="margin-top:1rem"></p>
     </div>
   </div>
 </section>
 
+<section class="block" aria-labelledby="long-t" style="padding-top:0">
+  <div class="wrap split">
+    <div>
+      <h2 id="long-t">What two minutes can't tell you</h2>
+      <p>Forty heads show a big difference and hide a small one. They also only test flicks, and a sens that flicks well can be worse at tracking.</p>
+    </div>
+    <div>
+      <p>The Sens Finder in the ValTrainer app is the long version of this test: 16 minutes, or 8 if you're in a hurry. Every step compares a lower and a higher sens blind, over flicks from 3 to 45°, tiny corrections and tracking, then halves the gap. The winner plays a last round against the sens you came with. If it can't beat that, the app tells you to keep yours.</p>
+      <p>It reads your sens and DPI from VALORANT, and never writes anything back. You type the new number in yourself.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="gear-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="gear">
+      <div>
+        <h3 id="gear-title">Low sens is easier with a light mouse: LAMZU Maya X V2</h3>
+        <p class="dim">Light and low, for palm, claw and fingertip grips. This is an affiliate link: ValTrainer earns a small commission if you buy, at no extra cost to you.</p>
+      </div>
+      <a class="btn btn-line" href="https://lamzu.com/products/lamzu-maya-x-v2?bg_ref=zzkrp561Sw" rel="sponsored noopener" target="_blank">See it on lamzu.com</a>
+    </div>
+  </div>
+</section>
+<section class="get" aria-label="Download ValTrainer">
+  <div class="wrap">
+    <p>The app reads your sens from VALORANT, so one centimetre on your pad is the same turn in both. Free, open source, no account.</p>
+    <a class="btn btn-get" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download for Windows <small><span data-version-label>v1.29.0</span>, <span data-size="setup">169 MB</span></small></a>
+  </div>
+</section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="foot">
       <div>
-        <a class="brand" href="/" aria-label="ValTrainer home"><img src="favicon-32.png" alt="" width="32" height="32" loading="lazy"><span><b>VAL</b>TRAINER</span></a>
-        <p style="margin-top:1rem">A free, open-source aim, movement and utility trainer for VALORANT players.</p>
+        <a class="brand" href="/"><img src="/favicon-32.png" alt="" width="32" height="32" loading="lazy"><span><b>Val</b>Trainer</span></a>
+        <p style="margin-top:1rem">A free, open-source aim, movement and utility trainer for VALORANT players on Windows.</p>
       </div>
-      <nav aria-labelledby="f-get">
-        <h2 id="f-get">GET IT</h2>
-        <ul>
-          <li><a data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download (Setup.exe)</a></li>
-          <li><a data-dl="portable" href="https://github.com/idoraz1/ValTrainer/releases/latest">Portable.zip</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/releases">All releases</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CHANGELOG.md">Changelog</a></li>
-        </ul>
-      </nav>
-      <nav aria-labelledby="f-help">
-        <h2 id="f-help">HELP</h2>
-        <ul>
-          <li><a href="/#install">Install guide</a></li>
-          <li><a href="/#faq">FAQ</a></li>
-          <li><a href="code-signing-policy.html#privacy">Privacy</a></li>
-          <li><a href="valorant-sensitivity-finder.html">VALORANT sensitivity finder</a></li>
-          <li><a href="aim-lab-alternative.html">Aim Lab / KovaaK's alternative</a></li>
-          <li><a href="valorant-crosshair.html">VALORANT crosshair codes</a></li>
-          <li><a href="valorant-spray-control.html">VALORANT spray control</a></li>
-          <li><a href="valorant-warm-up.html">VALORANT warm-up routine</a></li>
-          <li><a href="code-signing-policy.html">Code signing policy</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/issues/new/choose">Report a bug or suggest a drill</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/SECURITY.md">Security policy</a></li>
-        </ul>
-      </nav>
-      <nav aria-labelledby="f-src">
-        <h2 id="f-src">OPEN SOURCE</h2>
-        <ul>
-          <li><a href="https://github.com/idoraz1/ValTrainer">GitHub repository</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CONTRIBUTING.md">Contributing</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/LICENSE">License (GPL-3.0-or-later)</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/ValTrainerGodot/CREDITS.md">Credits</a></li>
-        </ul>
-      </nav>
+      <nav aria-labelledby="f-tools"><h2 id="f-tools">Free tools</h2><ul>
+        <li><a href="/valorant-crosshair.html">VALORANT crosshair tester</a></li>
+        <li><a href="/valorant-spray-control.html">VALORANT spray patterns</a></li>
+        <li><a href="/valorant-sensitivity-finder.html">VALORANT sens converter</a></li>
+        <li><a href="/valorant-warm-up.html">VALORANT warm-up timer</a></li>
+      </ul></nav>
+      <nav aria-labelledby="f-get"><h2 id="f-get">Get it</h2><ul>
+        <li><a data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Installer</a></li>
+        <li><a data-dl="portable" href="https://github.com/idoraz1/ValTrainer/releases/latest">Portable zip</a></li>
+        <li><a href="https://idoraz1.itch.io/valtrainer">itch.io</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CHANGELOG.md">Changelog</a></li>
+        <li><a href="/#install">Install help</a></li>
+      </ul></nav>
+      <nav aria-labelledby="f-proj"><h2 id="f-proj">Project</h2><ul>
+        <li><a href="/about.html">About and how we measure</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer">Source code</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer/issues/new/choose">Report a bug</a></li>
+        <li><a href="/code-signing-policy.html#privacy">Privacy</a></li>
+        <li><a href="/code-signing-policy.html">Code signing policy</a></li>
+        <li><a href="https://ko-fi.com/idoraz1">Support on Ko-fi</a></li>
+        <li><a href="https://buymeacoffee.com/idoraz1">Buy Me a Coffee</a></li>
+      </ul></nav>
     </div>
     <div class="legal">
-      <p>Copyright © 2026 ValTrainer contributors. ValTrainer is free software under the GNU General Public License,
-        version 3 or (at your option) any later version. It is distributed in the hope that it will be useful, but without any warranty.</p>
-      <p>ValTrainer uses no Riot art, audio or models. ValTrainer is fan-made and is not endorsed by or affiliated with
-        Riot Games. VALORANT and its agent and map names are trademarks of Riot Games, Inc.</p>
+      <p>Copyright © 2026 ValTrainer contributors. Free software under the GNU General Public License, version 3 or (at your option) any later version, without any warranty.</p>
+      <p>ValTrainer is fan-made and is not endorsed by or affiliated with Riot Games. It uses no Riot art, audio or models. VALORANT and its agent and map names are trademarks of Riot Games, Inc.</p>
     </div>
   </div>
 </footer>

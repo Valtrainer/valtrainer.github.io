@@ -4,82 +4,106 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Code signing policy · ValTrainer</title>
-<meta name="description" content="How ValTrainer's Windows releases are code-signed (free code signing by SignPath.io, certificate by SignPath Foundation), who can approve a signed release, and ValTrainer's privacy policy.">
+<meta name="description" content="How ValTrainer's Windows releases are signed, who can approve a release, and what the app and this website do with your data.">
 <link rel="canonical" href="https://valtrainer.dev/code-signing-policy.html">
 <meta name="theme-color" content="#0f1923">
-<meta name="color-scheme" content="dark">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ValTrainer">
 <meta property="og:title" content="Code signing policy · ValTrainer">
-<meta property="og:description" content="Free code signing provided by SignPath.io, certificate by SignPath Foundation. Team roles and privacy policy.">
+<meta property="og:description" content="How ValTrainer's Windows releases are signed, who can approve a release, and what the app and this website do with your data.">
 <meta property="og:url" content="https://valtrainer.dev/code-signing-policy.html">
 <meta property="og:image" content="https://valtrainer.dev/media/og-image.jpg">
-
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css">
-<script>document.documentElement.className += " js";</script>
-<script src="js/main.js" defer></script>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/site.css">
+<script src="/js/main.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://valtrainer.dev/code-signing-policy.html#page",
+   "url": "https://valtrainer.dev/code-signing-policy.html",
+   "name": "Code signing policy · ValTrainer",
+   "description": "How ValTrainer's Windows releases are signed, who can approve a release, and what the app and this website do with your data.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://valtrainer.dev/#website"
+   },
+   "author": {
+    "@id": "https://valtrainer.dev/#author"
+   },
+   "datePublished": "2026-10-03",
+   "dateModified": "2026-12-28"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://valtrainer.dev/#author",
+   "name": "idoraz1",
+   "url": "https://github.com/idoraz1"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "ValTrainer",
+     "item": "https://valtrainer.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Code signing policy",
+     "item": "https://valtrainer.dev/code-signing-policy.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="ValTrainer home">
-      <img src="favicon-32.png" alt="" width="32" height="32">
-      <span><b>VAL</b>TRAINER</span>
-    </a>
+    <a class="brand" href="/" aria-label="ValTrainer home"><img src="/favicon-32.png" alt="" width="32" height="32"><span><b>Val</b>Trainer</span></a>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="/#features">Features</a></li>
-        <li><a href="/#drills">Drills</a></li>
-        <li class="nav-guides">
-          <details>
-            <summary>Guides</summary>
-            <ul class="nav-menu">
-              <li><a href="/valorant-sensitivity-finder.html">Sens Finder</a></li>
-              <li><a href="/valorant-crosshair.html">Crosshair codes</a></li>
-              <li><a href="/valorant-spray-control.html">Spray control</a></li>
-              <li><a href="/valorant-warm-up.html">Warm-up</a></li>
-              <li><a href="/aim-lab-alternative.html">Aim Lab alternative</a></li>
-              <li class="nav-menu-all"><a href="/#guides">All guides and gear</a></li>
-            </ul>
-          </details>
-        </li>
-        <li><a href="/#gear">Gear</a></li>
-        <li><a href="/#faq">FAQ</a></li>
-        <li class="nav-wide"><a href="/#changelog">Changelog</a></li>
+        <li><a href="/valorant-crosshair.html">Crosshair</a></li>
+        <li><a href="/valorant-spray-control.html">Spray</a></li>
+        <li><a href="/valorant-sensitivity-finder.html">Sensitivity</a></li>
+        <li><a href="/valorant-warm-up.html">Warm-up</a></li>
+        <li><a href="/aim-lab-alternative.html">Compare</a></li>
+        <li><a href="/about.html">About</a></li>
         <li><a href="https://discord.gg/Y6UKUX89C8">Discord</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer">GitHub</a></li>
       </ul>
     </nav>
-    <a class="gh-link" href="https://github.com/idoraz1/ValTrainer" aria-label="ValTrainer on GitHub">
-      <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-    </a>
-    <a class="btn btn-primary btn-sm" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download</a>
+    <a class="btn btn-get btn-sm" data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download</a>
   </div>
 </header>
 
 <main id="main">
-
-<section class="section policy" aria-labelledby="policy-title">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="kicker">Legal · Code signing</p>
+<div class="wrap">
+    <header class="page-head">
       <h1 id="policy-title">Code signing policy</h1>
       <p>Windows checks the digital signature of programs you download. Here is how ValTrainer's releases are
         signed, who can approve a signed release, and what the program does on your network.</p>
     </header>
 
-    <div class="policy-body">
-      <section class="panel" aria-labelledby="sign-title">
+    <div class="prose" style="padding-bottom:3rem">
+      <section aria-labelledby="sign-title">
         <h2 id="sign-title">Signing</h2>
-        <p class="policy-lead">Free code signing provided by <a href="https://signpath.io">SignPath.io</a>,
+        <p>Free code signing provided by <a href="https://signpath.io">SignPath.io</a>,
           certificate by <a href="https://signpath.org">SignPath Foundation</a>.</p>
-        <ul class="ticks">
+        <ul>
           <li><b>What is signed:</b> the Windows installer (<code>ValTrainer-…-Setup.exe</code>) and the program
             (<code>ValTrainer.exe</code>, also inside the portable zip) attached to the official releases on
             <a href="https://github.com/idoraz1/ValTrainer/releases">GitHub</a>.</li>
@@ -94,23 +118,23 @@
         </ul>
       </section>
 
-      <section class="panel" aria-labelledby="roles-title">
+      <section aria-labelledby="roles-title">
         <h2 id="roles-title">Team roles</h2>
-        <dl class="roles">
-          <div><dt>Committers and reviewers</dt><dd><a href="https://github.com/idoraz1">idoraz1</a></dd></div>
-          <div><dt>Approvers</dt><dd><a href="https://github.com/idoraz1">idoraz1</a></dd></div>
-        </dl>
-        <p class="dim small">Committers and reviewers can change the source code and review contributions. Approvers
+        <ul>
+          <li>Committers and reviewers: <a href="https://github.com/idoraz1">idoraz1</a></li>
+          <li>Approvers: <a href="https://github.com/idoraz1">idoraz1</a></li>
+        </ul>
+        <p class="note">Committers and reviewers can change the source code and review contributions. Approvers
           approve each code signing request. Outside contributions go through pull requests that a reviewer reads
           before merging.</p>
       </section>
 
-      <section class="panel" id="privacy" aria-labelledby="privacy-title">
+      <section id="privacy" aria-labelledby="privacy-title">
         <h2 id="privacy-title">Privacy policy</h2>
-        <p class="policy-lead">This program will not transfer any information to other networked systems unless specifically requested by the user</p>
+        <p>This program will not transfer any information to other networked systems unless specifically requested by the user</p>
         <p>ValTrainer has two network features, and neither runs without you. The first is the update check, which
           from version 1.4.1 is <strong>off until you allow it</strong>:</p>
-        <ul class="ticks">
+        <ul>
           <li><b>You're asked first:</b> on the first start, ValTrainer asks “Check GitHub for new versions?”. Until
             you choose <i>Enable updates</i>, it makes no network request at all. Choose <i>Not now</i> and it stays offline.</li>
           <li><b>What it asks:</b> with updates enabled, ValTrainer asks GitHub's API (<code>api.github.com</code>)
@@ -126,7 +150,7 @@
             VALORANT's settings files are only read, on your PC.</li>
         </ul>
         <p>The second is <strong>bug reports</strong> (from version 1.9.0), sent only when you ask:</p>
-        <ul class="ticks">
+        <ul>
           <li><b>Only when you press Send:</b> nothing is sent until you fill in the Report a bug form and press
             <i>Send</i>. <i>Copy report</i> and <i>Open on GitHub</i> send nothing.</li>
           <li><b>What it sends:</b> exactly what the form's “What gets sent” preview shows: your text, an optional Discord
@@ -138,58 +162,49 @@
             #bug-reports forum on the ValTrainer Discord, where server members can see it. The relay keeps only a
             shortened hash of your IP address for one hour, to limit spam; your IP is never posted.</li>
         </ul>
-        <p class="dim small">Versions 1.3.0 to 1.4.0 checked for updates automatically unless you turned it off in
+        <p class="note">Versions 1.3.0 to 1.4.0 checked for updates automatically unless you turned it off in
           Settings. This website has no cookies, analytics, trackers or ads; it is hosted on GitHub Pages, which keeps
-          standard server logs under GitHub's privacy statement.</p>
+          standard server logs under GitHub's privacy statement. The tools on it (crosshair tester, spray chart, sens
+          converter, warm-up timer) remember your sens, DPI, crosshair and enemy colour in your own browser's storage. They are never sent anywhere,
+          and clearing the site's data in your browser removes them.</p>
       </section>
     </div>
   </div>
-</section>
-
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="foot">
       <div>
-        <a class="brand" href="/" aria-label="ValTrainer home"><img src="favicon-32.png" alt="" width="32" height="32" loading="lazy"><span><b>VAL</b>TRAINER</span></a>
-        <p style="margin-top:1rem">A free, open-source aim, movement and utility trainer for VALORANT players.</p>
+        <a class="brand" href="/"><img src="/favicon-32.png" alt="" width="32" height="32" loading="lazy"><span><b>Val</b>Trainer</span></a>
+        <p style="margin-top:1rem">A free, open-source aim, movement and utility trainer for VALORANT players on Windows.</p>
       </div>
-      <nav aria-labelledby="f-get">
-        <h2 id="f-get">GET IT</h2>
-        <ul>
-          <li><a data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Download (Setup.exe)</a></li>
-          <li><a data-dl="portable" href="https://github.com/idoraz1/ValTrainer/releases/latest">Portable.zip</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/releases">All releases</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CHANGELOG.md">Changelog</a></li>
-        </ul>
-      </nav>
-      <nav aria-labelledby="f-help">
-        <h2 id="f-help">HELP</h2>
-        <ul>
-          <li><a href="/#install">Install guide</a></li>
-          <li><a href="/#faq">FAQ</a></li>
-          <li><a href="#privacy">Privacy</a></li>
-          <li><a href="code-signing-policy.html" aria-current="page">Code signing policy</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/issues/new/choose">Report a bug or suggest a drill</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/SECURITY.md">Security policy</a></li>
-        </ul>
-      </nav>
-      <nav aria-labelledby="f-src">
-        <h2 id="f-src">OPEN SOURCE</h2>
-        <ul>
-          <li><a href="https://github.com/idoraz1/ValTrainer">GitHub repository</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CONTRIBUTING.md">Contributing</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/LICENSE">License (GPL-3.0-or-later)</a></li>
-          <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/ValTrainerGodot/CREDITS.md">Credits</a></li>
-        </ul>
-      </nav>
+      <nav aria-labelledby="f-tools"><h2 id="f-tools">Free tools</h2><ul>
+        <li><a href="/valorant-crosshair.html">VALORANT crosshair tester</a></li>
+        <li><a href="/valorant-spray-control.html">VALORANT spray patterns</a></li>
+        <li><a href="/valorant-sensitivity-finder.html">VALORANT sens converter</a></li>
+        <li><a href="/valorant-warm-up.html">VALORANT warm-up timer</a></li>
+      </ul></nav>
+      <nav aria-labelledby="f-get"><h2 id="f-get">Get it</h2><ul>
+        <li><a data-dl="setup" href="https://github.com/idoraz1/ValTrainer/releases/latest">Installer</a></li>
+        <li><a data-dl="portable" href="https://github.com/idoraz1/ValTrainer/releases/latest">Portable zip</a></li>
+        <li><a href="https://idoraz1.itch.io/valtrainer">itch.io</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer/blob/main/CHANGELOG.md">Changelog</a></li>
+        <li><a href="/#install">Install help</a></li>
+      </ul></nav>
+      <nav aria-labelledby="f-proj"><h2 id="f-proj">Project</h2><ul>
+        <li><a href="/about.html">About and how we measure</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer">Source code</a></li>
+        <li><a href="https://github.com/idoraz1/ValTrainer/issues/new/choose">Report a bug</a></li>
+        <li><a href="/code-signing-policy.html#privacy">Privacy</a></li>
+        <li><a href="/code-signing-policy.html">Code signing policy</a></li>
+        <li><a href="https://ko-fi.com/idoraz1">Support on Ko-fi</a></li>
+        <li><a href="https://buymeacoffee.com/idoraz1">Buy Me a Coffee</a></li>
+      </ul></nav>
     </div>
     <div class="legal">
-      <p>Copyright © 2026 ValTrainer contributors. ValTrainer is free software under the GNU General Public License,
-        version 3 or (at your option) any later version. It is distributed in the hope that it will be useful, but without any warranty.</p>
-      <p>ValTrainer uses no Riot art, audio or models. ValTrainer is fan-made and is not endorsed by or affiliated with
-        Riot Games. VALORANT and its agent and map names are trademarks of Riot Games, Inc.</p>
+      <p>Copyright © 2026 ValTrainer contributors. Free software under the GNU General Public License, version 3 or (at your option) any later version, without any warranty.</p>
+      <p>ValTrainer is fan-made and is not endorsed by or affiliated with Riot Games. It uses no Riot art, audio or models. VALORANT and its agent and map names are trademarks of Riot Games, Inc.</p>
     </div>
   </div>
 </footer>
